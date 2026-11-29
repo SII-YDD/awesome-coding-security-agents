@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "entries": [
     {
       "id": "reviewbench",
@@ -4525,6 +4525,109 @@
           "url": "https://arxiv.org/abs/2611.33396"
         }
       ]
+    },
+    {
+      "id": "ephyra-agentic-property-based-testing",
+      "paper_id": "2611.23282",
+      "title": "Ephyra: A Property-Based Testing Framework for the LLM Era",
+      "institution": "Datadog",
+      "first_author": "Alperen Keles",
+      "publication_date": "2026-10-23",
+      "blog_publication_date": "2026-11-24",
+      "type": "arXiv 预印本及官方实验更新",
+      "publication_kind": "paper",
+      "category": "software-engineering",
+      "tags": [
+        "property-based-testing",
+        "test-generation",
+        "coverage"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2611.23282",
+      "institution_source": "https://arxiv.org/html/2611.23282v1",
+      "summary": "让编码智能体根据执行反馈改写属性测试的输入生成器，扩展可测试的程序行为。",
+      "caveat": "11 月更新扩大目标并报告维护者确认数，采用不同实验与验证口径；旧论文的固定预算只适用于早期试验。",
+      "reading_scope": "arXiv v1 方法、早期实证与局限，11 月 24 日官方博客的扩展结果、覆盖率和维护者状态，作者仓库 README",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.23282"
+        },
+        {
+          "kind": "code",
+          "label": "属性测试框架",
+          "url": "https://github.com/datadog-labs/ephyra"
+        },
+        {
+          "kind": "blog",
+          "label": "Datadog 扩展实验",
+          "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+        }
+      ],
+      "added_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "evidence_status": "author-reported"
+    },
+    {
+      "id": "repoeviagent-repoeviqa",
+      "paper_id": "2611.31873",
+      "title": "RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks",
+      "institution": "NUS",
+      "first_author": "Aoqi Hu",
+      "publication_date": "2026-11-24",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "category": "coding-agents",
+      "tags": [
+        "repository-understanding",
+        "benchmark",
+        "evidence-grounding"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2611.31873",
+      "institution_source": "https://arxiv.org/html/2611.31873v1",
+      "summary": "在隔离仓库中合成带静态或运行证据的问答及逐项评分规则，并用人工复核构建仓库理解评测。",
+      "caveat": "样本来自筛选过的热门仓库；模型判分依赖同一裁判，并发子类样本需要单独看，未核实公开复现包。",
+      "reading_scope": "arXiv v1 仓库和环境筛选、证据合成、人工审核、表 1–2、评测规则及类别分析",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.31873"
+        }
+      ],
+      "added_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "evidence_status": "author-reported"
+    },
+    {
+      "id": "grab-scarlet-production-data-pipelines",
+      "title": "How Grab built Scarlet: the AI teammate that turns a Slack message into a production data pipeline",
+      "institution": "Grab",
+      "first_author": "Sneh Agrawal",
+      "publication_date": "2026-11-23",
+      "type": "官方工程案例",
+      "publication_kind": "blog",
+      "category": "coding-agents",
+      "tags": [
+        "data-engineering",
+        "production-validation",
+        "least-privilege"
+      ],
+      "canonical_url": "https://engineering.grab.com/how-grab-built-scarlet-blog",
+      "institution_source": "https://engineering.grab.com/how-grab-built-scarlet-blog",
+      "summary": "将流水线请求转为合并请求，用隔离运行产物与生产表比对验证数据，并保留人工合并。",
+      "caveat": "合并率来自单公司上线观测，任务构成同时变化；批作业泛化、误放行率及独立复现仍待证据。",
+      "reading_scope": "官方文章正文的迭代背景、权限、技能发布、生产比对、图 6 数据及现有限制",
+      "links": [
+        {
+          "kind": "blog",
+          "label": "Grab 工程文章",
+          "url": "https://engineering.grab.com/how-grab-built-scarlet-blog"
+        }
+      ],
+      "added_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "evidence_status": "author-reported"
     }
   ]
 }
