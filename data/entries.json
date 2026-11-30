@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "entries": [
     {
       "id": "reviewbench",
@@ -4628,6 +4628,119 @@
       "added_date": "2026-11-29",
       "updated_date": "2026-11-29",
       "evidence_status": "author-reported"
+    },
+    {
+      "id": "specengineeringbench",
+      "paper_id": "2611.32973",
+      "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers",
+      "institution": "TokenWave AI",
+      "first_author": "Xingjian Wang",
+      "publication_date": "2026-11-24",
+      "category": "software-engineering",
+      "tags": [
+        "test-generation",
+        "specification",
+        "benchmark"
+      ],
+      "summary": "让编码智能体从功能规范探索多缺陷仓库，用缺陷版和修复版分别衡量生成测试及定位能力。",
+      "caveat": "小型 Python 样本及并置的历史缺陷，已知修复位置是定位的参考，覆盖率与缺陷区分能力分开计分。",
+      "reading_scope": "arXiv v1 PDF §2–4、表 2–4、测试与定位指标、仓库及数据说明",
+      "canonical_url": "https://arxiv.org/abs/2611.32973",
+      "institution_source": "https://arxiv.org/pdf/2611.32973v1",
+      "added_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.32973"
+        },
+        {
+          "kind": "code",
+          "label": "作者评测代码",
+          "url": "https://github.com/TokenWave-AI/SpecEngineeringBench"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者数据集",
+          "url": "https://huggingface.co/datasets/Tokenwave-AI/SpecEngineeringBench"
+        }
+      ]
+    },
+    {
+      "id": "swe-gym-verified-audit",
+      "paper_id": "2611.30207",
+      "title": "What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym",
+      "institution": "AMD",
+      "first_author": "Yikai Zhang",
+      "publication_date": "2026-11-23",
+      "category": "coding-agents",
+      "tags": [
+        "training-data",
+        "reward-verification",
+        "benchmark-audit"
+      ],
+      "summary": "用执行证据审查代码任务的隐藏测试，修正误拒并对照评估数据质量对智能体训练的影响。",
+      "caveat": "人工仅抽查；匹配任务规模和难度的训练只覆盖一个 9B 模型和三种随机种子，原留出测试仍可能误收。",
+      "reading_scope": "arXiv v1 审计定义、数据发布、三随机种子训练、表 2 与局限，核对作者数据和代码",
+      "canonical_url": "https://arxiv.org/abs/2611.30207",
+      "institution_source": "https://arxiv.org/html/2611.30207v1",
+      "added_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.30207"
+        },
+        {
+          "kind": "code",
+          "label": "作者审计流程",
+          "url": "https://github.com/Arist12/SWE-Gym-Verified"
+        },
+        {
+          "kind": "artifacts",
+          "label": "审计数据与判据",
+          "url": "https://huggingface.co/datasets/Arist12/SWE-Gym-Verified"
+        }
+      ]
+    },
+    {
+      "id": "precept-secure-coding-principles",
+      "paper_id": "2611.33519",
+      "title": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
+      "institution": "University at Buffalo",
+      "first_author": "Keyan Guo",
+      "publication_date": "2026-11-24",
+      "category": "agent-security",
+      "tags": [
+        "secure-coding",
+        "agent-memory",
+        "regression-testing"
+      ],
+      "summary": "把安全修复经验写成跨会话原则，在独立测试中验证功能与安全后再保留规则。",
+      "caveat": "增益主要见于函数级基准；仓库级试验未检出显著提升，规则演化和推理都增加计算开销。",
+      "reading_scope": "arXiv v1 初始研究、原则验收、按任务族切分、表 VI、VII、X 与附录成本",
+      "canonical_url": "https://arxiv.org/abs/2611.33519",
+      "institution_source": "https://arxiv.org/html/2611.33519v1",
+      "added_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.33519"
+        }
+      ]
     }
   ]
 }
