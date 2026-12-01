@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "entries": [
     {
       "id": "reviewbench",
@@ -4739,6 +4739,114 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2611.33519"
+        }
+      ]
+    },
+    {
+      "id": "swe-sweep",
+      "paper_id": "2611.35250",
+      "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+      "institution": "Meta FAIR",
+      "first_author": "Kilian Lieret",
+      "publication_date": "2026-11-25",
+      "category": "coding-agents",
+      "tags": [
+        "repository-maintenance",
+        "bug-discovery",
+        "benchmark"
+      ],
+      "summary": "在不提供工单的仓库快照中评估智能体主动找错和修复，并用隐藏用例与回归测试判定结果。",
+      "caveat": "论文只统计已知且经筛选的历史问题；4.7% 是固定 v1 主实验结果，项目榜单另列后来加入的评测。",
+      "reading_scope": "arXiv v1 构建与质量审计、表 4 和 7、成本及局限；核对公开项目与评测代码",
+      "canonical_url": "https://arxiv.org/abs/2611.35250",
+      "institution_source": "https://arxiv.org/html/2611.35250v1",
+      "added_date": "2026-12-01",
+      "updated_date": "2026-12-01",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.35250"
+        },
+        {
+          "kind": "code",
+          "label": "作者评测代码",
+          "url": "https://github.com/facebookresearch/swe-sweep"
+        },
+        {
+          "kind": "project",
+          "label": "项目与榜单",
+          "url": "https://swesweep.com"
+        }
+      ]
+    },
+    {
+      "id": "amore-agentic-metamorphic-web-testing",
+      "paper_id": "2611.37418",
+      "title": "AMoRE: An agentic framework for end-to-end metamorphic testing of web applications",
+      "institution": "University of Málaga",
+      "first_author": "Andrei Coman",
+      "publication_date": "2026-11-27",
+      "category": "software-engineering",
+      "tags": [
+        "end-to-end-testing",
+        "metamorphic-testing",
+        "browser-agents"
+      ],
+      "summary": "从网页生成成对操作及预期关系，编译为端到端测试并在重放时比较实际观察值。",
+      "caveat": "五站点、单模型的可行性研究；首轮共有 26 项关系失败，人工未确认目标缺陷，环境漂移和断言脆弱是主要边界。",
+      "reading_scope": "arXiv v1 架构、五站点评估、表 3–4、成本与复跑；核对作者仓库和验证说明",
+      "canonical_url": "https://arxiv.org/abs/2611.37418",
+      "institution_source": "https://arxiv.org/html/2611.37418v1",
+      "added_date": "2026-12-01",
+      "updated_date": "2026-12-01",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.37418"
+        },
+        {
+          "kind": "code",
+          "label": "作者工具与验证脚本",
+          "url": "https://github.com/a-coman/AMoRE"
+        }
+      ]
+    },
+    {
+      "id": "human-reviewer-ai-security-patch-labels",
+      "paper_id": "2611.37680",
+      "title": "Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment",
+      "institution": "TU Hamburg",
+      "first_author": "Emanuele Iannone",
+      "publication_date": "2026-11-27",
+      "category": "agent-security",
+      "tags": [
+        "security-code-review",
+        "provenance",
+        "human-evaluation"
+      ],
+      "summary": "让评审者先盲评安全补丁，再披露受控作者标签，测量来源信息如何改变同一批补丁的选择。",
+      "caveat": "分析含 93 人、14 名业界参与者；真实代码来自两个模型，测量的是来源标签的影响，不能据此估计真实工作流准确率。",
+      "reading_scope": "arXiv v1 样本筛选、四轮受控设计、表 7 及有效性威胁",
+      "canonical_url": "https://arxiv.org/abs/2611.37680",
+      "institution_source": "https://arxiv.org/html/2611.37680v1",
+      "added_date": "2026-12-01",
+      "updated_date": "2026-12-01",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2611.37680"
         }
       ]
     }
