@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-126-6366f1?style=flat-square" alt="Papers and blogs: 126"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--01-14b8a6?style=flat-square" alt="Updated: 2026-12-01"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-129-6366f1?style=flat-square" alt="Papers and blogs: 129"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--03-14b8a6?style=flat-square" alt="Updated: 2026-12-03"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>32 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>40 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>33 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>41 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>29 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>30 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>10 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-01.md"><b>2026-12-01</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-03.md"><b>2026-12-03</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Meta FAIR</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.35250">SWE-sweep: Can Agents Autonomously Find and Fix Bugs?</a></b><br><br>在不提供工单的仓库快照中评估智能体主动找错和修复，并用隐藏用例与回归测试判定结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.35250">Paper</a><br><a href="https://github.com/facebookresearch/swe-sweep">Code</a><br><a href="https://swesweep.com">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>University of Málaga</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37418">AMoRE: An agentic framework for end-to-end metamorphic testing of web applications</a></b><br><br>从网页生成成对操作及预期关系，编译为端到端测试并在重放时比较实际观察值。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37418">Paper</a><br><a href="https://github.com/a-coman/AMoRE">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>TU Hamburg</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37680">Human Reviewers&#x27; Attitudes Toward LLM-generated Security Patches: A Controlled Experiment</a></b><br><br>让评审者先盲评安全补丁，再披露受控作者标签，测量来源信息如何改变同一批补丁的选择。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37680">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Xi’an Jiaotong University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></b><br><br>把执行节奏与上下文管理交给模型，对照五个基准测量任务得分、成本与耗时。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02442">Paper</a><br><a href="https://github.com/microsoft/FreeHand">Code</a><br><a href="https://microsoft.github.io/FreeHand/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Hasso Plattner Institute</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01514">Mighty Models, Terrible Teammates</a></b><br><br>用带私有约束的工程协作与中途替换实验，测量交接遗漏怎样影响接手完成率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01514">Paper</a><br><a href="https://github.com/gkaissis/mighty-models-terrible-teammates">Code</a><br><a href="https://gkaissis.github.io/mighty-models-terrible-teammates/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Independent Researchers</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01881">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</a></b><br><br>用 PostgreSQL 的最终状态评估任务完成和写入安全，在模拟环境中对照七种运行时保护。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01881">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02442" title="Freehand: The Bitter Lesson Comes to Agent Harnesses">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></b><br><br>把执行节奏与上下文管理交给模型，对照五个基准测量任务得分、成本与耗时。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02442">Paper</a><br><a href="https://github.com/microsoft/FreeHand">Code</a><br><a href="https://microsoft.github.io/FreeHand/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>Meta FAIR</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.35250" title="SWE-sweep: Can Agents Autonomously Find and Fix Bugs?">SWE-sweep: Can Agents Autonomously Find and Fix Bugs?</a></b><br><br>在不提供工单的仓库快照中评估智能体主动找错和修复，并用隐藏用例与回归测试判定结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.35250">Paper</a><br><a href="https://github.com/facebookresearch/swe-sweep">Code</a><br><a href="https://swesweep.com">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>TU Delft</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.34617" title="Evaluating More with Less: Black-Box Test Selection for AI Agents">Evaluating More with Less: Black-Box Test Selection for AI Agents</a></b><br><br>从题面与元数据挑选评测子集，分别估计智能体整体成功率和提高有限预算下的失败发现率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.34617">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-24</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.31873" title="RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks">RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks</a></b><br><br>在隔离仓库中合成带静态或运行证据的问答及逐项评分规则，并用人工复核构建仓库理解评测。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.31873">Paper</a></td></tr>
@@ -93,6 +94,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Hasso Plattner Institute</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01514" title="Mighty Models, Terrible Teammates">Mighty Models, Terrible Teammates</a></b><br><br>用带私有约束的工程协作与中途替换实验，测量交接遗漏怎样影响接手完成率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01514">Paper</a><br><a href="https://github.com/gkaissis/mighty-models-terrible-teammates">Code</a><br><a href="https://gkaissis.github.io/mighty-models-terrible-teammates/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-27</code><br><sub>University of Málaga</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37418" title="AMoRE: An agentic framework for end-to-end metamorphic testing of web applications">AMoRE: An agentic framework for end-to-end metamorphic testing of web applications</a></b><br><br>从网页生成成对操作及预期关系，编译为端到端测试并在重放时比较实际观察值。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37418">Paper</a><br><a href="https://github.com/a-coman/AMoRE">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>Independent Researcher</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.34377" title="SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals in the IDE">SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals in the IDE</a></b><br><br>结合 IDE 事件、智能体编辑日志与 Git 历史归因变更，生成学习线索、待审顺序及风险热点。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.34377">Paper</a><br><a href="https://github.com/vahidetemadi/smartlens">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>University of Kansas</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.33748" title="REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback">REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback</a></b><br><br>用硬件结构与验证反馈引导 RTL 修复，并为每个候选保留测试、行为保持和实现成本证据。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.33748">Paper</a></td></tr>
@@ -170,6 +172,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Independent Researchers</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01881" title="EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</a></b><br><br>用 PostgreSQL 的最终状态评估任务完成和写入安全，在模拟环境中对照七种运行时保护。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01881">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-27</code><br><sub>TU Hamburg</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37680" title="Human Reviewers&#x27; Attitudes Toward LLM-generated Security Patches: A Controlled Experiment">Human Reviewers&#x27; Attitudes Toward LLM-generated Security Patches: A Controlled Experiment</a></b><br><br>让评审者先盲评安全补丁，再披露受控作者标签，测量来源信息如何改变同一批补丁的选择。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37680">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-24</code><br><sub>University at Buffalo</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.33519" title="PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles">PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles</a></b><br><br>把安全修复经验写成跨会话原则，在独立测试中验证功能与安全后再保留规则。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.33519">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-23</code><br><sub>LibreDB Studio</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.30483" title="When an AI agent makes a mistake in a database, what decides the damage?">When an AI agent makes a mistake in a database, what decides the damage?</a></b><br><br>在受控数据库中比较最小权限和原生备份恢复，用预置标记数据的存留衡量错误对任务范围外数据的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.30483">Paper</a></td></tr>

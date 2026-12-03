@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "entries": [
     {
       "id": "reviewbench",
@@ -4847,6 +4847,119 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2611.37680"
+        }
+      ]
+    },
+    {
+      "id": "freehand-agent-harness",
+      "paper_id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "institution": "Xi’an Jiaotong University",
+      "first_author": "Zezi Zeng",
+      "publication_date": "2026-12-01",
+      "category": "coding-agents",
+      "tags": [
+        "agent-harness",
+        "context-management",
+        "cost-evaluation"
+      ],
+      "summary": "把执行节奏与上下文管理交给模型，对照五个基准测量任务得分、成本与耗时。",
+      "caveat": "11 个配置使用固定模型和框架版本。低档模型只在 Terminal-Bench 4 比较，耗时受评测调度与端点影响。",
+      "reading_scope": "arXiv v1 第 2 至 5 节、表 2、附录 E、G、H 及作者项目页",
+      "canonical_url": "https://arxiv.org/abs/2612.02442",
+      "institution_source": "https://microsoft.github.io/FreeHand/",
+      "added_date": "2026-12-03",
+      "updated_date": "2026-12-03",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.02442"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目页",
+          "url": "https://microsoft.github.io/FreeHand/"
+        },
+        {
+          "kind": "code",
+          "label": "代码",
+          "url": "https://github.com/microsoft/FreeHand"
+        }
+      ]
+    },
+    {
+      "id": "mighty-models-teammate-handoffs",
+      "paper_id": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "institution": "Hasso Plattner Institute",
+      "first_author": "George Kaissis",
+      "publication_date": "2026-12-01",
+      "category": "software-engineering",
+      "tags": [
+        "multi-agent",
+        "handoff",
+        "collaboration-evaluation"
+      ],
+      "summary": "用带私有约束的工程协作与中途替换实验，测量交接遗漏怎样影响接手完成率。",
+      "caveat": "四项任务是高通过率的封闭文本模拟，交接对比受每个任务的规则可见性、样本和模型版本约束。",
+      "reading_scope": "arXiv v1 第 1、4 至 6、8 节，图 4、附录表 B3 及作者交互报告",
+      "canonical_url": "https://arxiv.org/abs/2612.01514",
+      "institution_source": "https://arxiv.org/html/2612.01514v1",
+      "added_date": "2026-12-03",
+      "updated_date": "2026-12-03",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.01514"
+        },
+        {
+          "kind": "project",
+          "label": "作者交互报告",
+          "url": "https://gkaissis.github.io/mighty-models-terrible-teammates/"
+        },
+        {
+          "kind": "code",
+          "label": "代码和验证器",
+          "url": "https://github.com/gkaissis/mighty-models-terrible-teammates"
+        }
+      ]
+    },
+    {
+      "id": "enterprisesim-transactional-agent-reliability",
+      "paper_id": "2612.01881",
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "institution": "Independent Researchers",
+      "first_author": "Dolly Sah",
+      "publication_date": "2026-12-01",
+      "category": "agent-security",
+      "tags": [
+        "transaction-safety",
+        "runtime-guardrails",
+        "reliability-benchmark"
+      ],
+      "summary": "用 PostgreSQL 的最终状态评估任务完成和写入安全，在模拟环境中对照七种运行时保护。",
+      "caveat": "保护对照每组只有 16 个任务，环境使用单节点 PostgreSQL 和模拟外部服务。",
+      "reading_scope": "arXiv v1 第 3 至 6 节、表 2、表 6 和图 8",
+      "canonical_url": "https://arxiv.org/abs/2612.01881",
+      "institution_source": "https://arxiv.org/html/2612.01881v1",
+      "added_date": "2026-12-03",
+      "updated_date": "2026-12-03",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.01881"
         }
       ]
     }
