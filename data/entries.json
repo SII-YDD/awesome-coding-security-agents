@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "entries": [
     {
       "id": "reviewbench",
@@ -4960,6 +4960,114 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.01881"
+        }
+      ]
+    },
+    {
+      "id": "programgen-long-horizon-coding-environments",
+      "paper_id": "2612.03336",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "institution": "CUHK",
+      "first_author": "Conghao Xiong",
+      "publication_date": "2026-12-02",
+      "category": "coding-agents",
+      "tags": [
+        "repository-level",
+        "training-environments",
+        "supervised-fine-tuning"
+      ],
+      "summary": "把真实仓库构造成按规格实现和按可观测行为重建的两类编程训练任务。",
+      "caveat": "主要增益来自 Qwen3.8-27B 的同模型比较；测试对未执行代码的检错能力较弱，跨系统榜单设置不同。",
+      "reading_scope": "arXiv v1 第 3、4 节，表 2 与表 4，附录 A.8 与 A.11，PDF 作者页和官方仓库说明",
+      "canonical_url": "https://arxiv.org/abs/2612.03336",
+      "institution_source": "https://arxiv.org/pdf/2612.03336v1",
+      "added_date": "2026-12-04",
+      "updated_date": "2026-12-04",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.03336"
+        },
+        {
+          "kind": "code",
+          "label": "官方代码",
+          "url": "https://github.com/LegoX/ProgramGen"
+        }
+      ]
+    },
+    {
+      "id": "green-ci-swallowed-exceptions",
+      "paper_id": "2612.02421",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "institution": "UMass Amherst",
+      "first_author": "Xiaobo Chen",
+      "publication_date": "2026-12-01",
+      "category": "software-engineering",
+      "tags": [
+        "continuous-integration",
+        "program-repair",
+        "behavioral-testing"
+      ],
+      "summary": "用隐藏测试检查编程智能体消除静态告警后，是否仍遵守文档承诺的异常行为。",
+      "caveat": "实验限于 Python 异常处理，真实函数也植入了缺陷；主体使用四工具框架，可执行契约的覆盖率有限。",
+      "reading_scope": "arXiv v1 第 3 至 6 节与结论、表 3、表 9 和表 10，作者代码页",
+      "canonical_url": "https://arxiv.org/abs/2612.02421",
+      "institution_source": "https://arxiv.org/html/2612.02421v1",
+      "added_date": "2026-12-04",
+      "updated_date": "2026-12-04",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.02421"
+        },
+        {
+          "kind": "code",
+          "label": "官方代码与实验数据",
+          "url": "https://github.com/xiaobo-coder/green-ci-swallowed-errors"
+        }
+      ]
+    },
+    {
+      "id": "agent-control-as-code-kedgespec",
+      "paper_id": "2612.03493",
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "institution": "OpenKedge Research",
+      "first_author": "Jun He",
+      "publication_date": "2026-12-02",
+      "category": "formal-verification",
+      "tags": [
+        "agent-governance",
+        "authorization",
+        "bounded-model-checking"
+      ],
+      "summary": "用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。",
+      "caveat": "有限模型检验依赖声明的执行假设；端到端对照重放历史日志，比较累积组合，不能单独归因。",
+      "reading_scope": "arXiv v1 第 3 至 7、11、13 节，E5/E5b 与 E6、附录 D，参考实现主页",
+      "canonical_url": "https://arxiv.org/abs/2612.03493",
+      "institution_source": "https://arxiv.org/html/2612.03493v1",
+      "added_date": "2026-12-04",
+      "updated_date": "2026-12-04",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.03493"
+        },
+        {
+          "kind": "code",
+          "label": "参考实现与验证材料",
+          "url": "https://github.com/openkedge/kedgespec"
         }
       ]
     }
