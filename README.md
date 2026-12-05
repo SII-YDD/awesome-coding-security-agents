@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-132-6366f1?style=flat-square" alt="Papers and blogs: 132"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--04-14b8a6?style=flat-square" alt="Updated: 2026-12-04"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-135-6366f1?style=flat-square" alt="Papers and blogs: 135"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--05-14b8a6?style=flat-square" alt="Updated: 2026-12-05"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>34 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>42 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>35 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>43 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>30 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>31 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>11 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-04.md"><b>2026-12-04</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-05.md"><b>2026-12-05</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>CUHK</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03336">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</a></b><br><br>把真实仓库构造成按规格实现和按可观测行为重建的两类编程训练任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03336">Paper</a><br><a href="https://github.com/LegoX/ProgramGen">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>UMass Amherst</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02421">Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</a></b><br><br>用隐藏测试检查编程智能体消除静态告警后，是否仍遵守文档承诺的异常行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02421">Paper</a><br><a href="https://github.com/xiaobo-coder/green-ci-swallowed-errors">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>OpenKedge Research</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03493">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></b><br><br>用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03493">Paper</a><br><a href="https://github.com/openkedge/kedgespec">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Amazon</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04613">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></b><br><br>将编程智能体的补丁规模和文件范围与参考修复对照，并评估最小改动提示。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04613">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>HU Berlin</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04314">ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</a></b><br><br>为编程任务构造含糊、缺失及矛盾的规格，评估助手追问后代码的正确性与交互成本。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04314">Paper</a><br><a href="https://github.com/serval-uni-lu/clarification-competition/">Code</a><br><a href="https://serval-uni-lu.github.io/clarification-competition/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>UA Little Rock</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03586">Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls</a></b><br><br>用任务级凭证约束模型上下文协议的工具与资源调用，并评估语义审查和来源追踪。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03586">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -51,6 +51,7 @@
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>CUHK</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03336" title="ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</a></b><br><br>把真实仓库构造成按规格实现和按可观测行为重建的两类编程训练任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03336">Paper</a><br><a href="https://github.com/LegoX/ProgramGen">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>Amazon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04613" title="Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></b><br><br>将编程智能体的补丁规模和文件范围与参考修复对照，并评估最小改动提示。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04613">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02442" title="Freehand: The Bitter Lesson Comes to Agent Harnesses">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></b><br><br>把执行节奏与上下文管理交给模型，对照五个基准测量任务得分、成本与耗时。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02442">Paper</a><br><a href="https://github.com/microsoft/FreeHand">Code</a><br><a href="https://microsoft.github.io/FreeHand/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>Meta FAIR</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.35250" title="SWE-sweep: Can Agents Autonomously Find and Fix Bugs?">SWE-sweep: Can Agents Autonomously Find and Fix Bugs?</a></b><br><br>在不提供工单的仓库快照中评估智能体主动找错和修复，并用隐藏用例与回归测试判定结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.35250">Paper</a><br><a href="https://github.com/facebookresearch/swe-sweep">Code</a><br><a href="https://swesweep.com">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-25</code><br><sub>TU Delft</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.34617" title="Evaluating More with Less: Black-Box Test Selection for AI Agents">Evaluating More with Less: Black-Box Test Selection for AI Agents</a></b><br><br>从题面与元数据挑选评测子集，分别估计智能体整体成功率和提高有限预算下的失败发现率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.34617">Paper</a></td></tr>
@@ -95,6 +96,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>HU Berlin</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04314" title="ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions">ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</a></b><br><br>为编程任务构造含糊、缺失及矛盾的规格，评估助手追问后代码的正确性与交互成本。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04314">Paper</a><br><a href="https://github.com/serval-uni-lu/clarification-competition/">Code</a><br><a href="https://serval-uni-lu.github.io/clarification-competition/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Hasso Plattner Institute</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01514" title="Mighty Models, Terrible Teammates">Mighty Models, Terrible Teammates</a></b><br><br>用带私有约束的工程协作与中途替换实验，测量交接遗漏怎样影响接手完成率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01514">Paper</a><br><a href="https://github.com/gkaissis/mighty-models-terrible-teammates">Code</a><br><a href="https://gkaissis.github.io/mighty-models-terrible-teammates/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>UMass Amherst</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02421" title="Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug">Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</a></b><br><br>用隐藏测试检查编程智能体消除静态告警后，是否仍遵守文档承诺的异常行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02421">Paper</a><br><a href="https://github.com/xiaobo-coder/green-ci-swallowed-errors">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-27</code><br><sub>University of Málaga</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37418" title="AMoRE: An agentic framework for end-to-end metamorphic testing of web applications">AMoRE: An agentic framework for end-to-end metamorphic testing of web applications</a></b><br><br>从网页生成成对操作及预期关系，编译为端到端测试并在重放时比较实际观察值。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37418">Paper</a><br><a href="https://github.com/a-coman/AMoRE">Code</a></td></tr>
@@ -174,6 +176,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>UA Little Rock</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03586" title="Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls">Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls</a></b><br><br>用任务级凭证约束模型上下文协议的工具与资源调用，并评估语义审查和来源追踪。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03586">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Independent Researchers</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01881" title="EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</a></b><br><br>用 PostgreSQL 的最终状态评估任务完成和写入安全，在模拟环境中对照七种运行时保护。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01881">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-27</code><br><sub>TU Hamburg</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.37680" title="Human Reviewers&#x27; Attitudes Toward LLM-generated Security Patches: A Controlled Experiment">Human Reviewers&#x27; Attitudes Toward LLM-generated Security Patches: A Controlled Experiment</a></b><br><br>让评审者先盲评安全补丁，再披露受控作者标签，测量来源信息如何改变同一批补丁的选择。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.37680">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-24</code><br><sub>University at Buffalo</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.33519" title="PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles">PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles</a></b><br><br>把安全修复经验写成跨会话原则，在独立测试中验证功能与安全后再保留规则。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.33519">Paper</a></td></tr>

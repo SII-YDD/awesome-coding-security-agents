@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "entries": [
     {
       "id": "reviewbench",
@@ -5068,6 +5068,109 @@
           "kind": "code",
           "label": "参考实现与验证材料",
           "url": "https://github.com/openkedge/kedgespec"
+        }
+      ]
+    },
+    {
+      "id": "dont-over-engineer-coding-agent-patches",
+      "paper_id": "2612.04613",
+      "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+      "institution": "Amazon",
+      "first_author": "Jay Desai",
+      "publication_date": "2026-12-02",
+      "category": "coding-agents",
+      "tags": [
+        "patch-scope",
+        "software-maintenance",
+        "prompt-intervention"
+      ],
+      "summary": "将编程智能体的补丁规模和文件范围与参考修复对照，并评估最小改动提示。",
+      "caveat": "参考补丁仅是一个实现；补丁大小与通过率的关系是观察结果，提示干预的正确性变化依模型而异。",
+      "reading_scope": "arXiv v1 第 3 至 6 节、表 3 和表 6 至 9、附录 B 与 H",
+      "canonical_url": "https://arxiv.org/abs/2612.04613",
+      "institution_source": "https://arxiv.org/pdf/2612.04613v1",
+      "added_date": "2026-12-05",
+      "updated_date": "2026-12-05",
+      "type": "arXiv 预印本 · AAAI-27 AgenticSE 工作坊已接收",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.04613"
+        }
+      ]
+    },
+    {
+      "id": "clarifysdk-coding-requirement-clarification",
+      "paper_id": "2612.04314",
+      "title": "ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions",
+      "institution": "HU Berlin",
+      "first_author": "Cedric Richter",
+      "publication_date": "2026-12-02",
+      "category": "software-engineering",
+      "tags": [
+        "requirements",
+        "clarification",
+        "interactive-benchmark"
+      ],
+      "summary": "为编程任务构造含糊、缺失及矛盾的规格，评估助手追问后代码的正确性与交互成本。",
+      "caveat": "函数级任务由模型辅助构造并经作者审阅；模拟用户、参考问答和问法评分会影响外推。",
+      "reading_scope": "arXiv v1 第 II 至 V 节、表 I 与 II、算法 1，公开 SDK 和竞赛说明",
+      "canonical_url": "https://arxiv.org/abs/2612.04314",
+      "institution_source": "https://arxiv.org/html/2612.04314v1",
+      "added_date": "2026-12-05",
+      "updated_date": "2026-12-05",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.04314"
+        },
+        {
+          "kind": "code",
+          "label": "官方 SDK 和基线",
+          "url": "https://github.com/serval-uni-lu/clarification-competition/"
+        },
+        {
+          "kind": "project",
+          "label": "官方竞赛项目",
+          "url": "https://serval-uni-lu.github.io/clarification-competition/"
+        }
+      ]
+    },
+    {
+      "id": "semfw-intent-bound-mcp-authorization",
+      "paper_id": "2612.03586",
+      "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+      "institution": "UA Little Rock",
+      "first_author": "Ridwan Amure",
+      "publication_date": "2026-12-02",
+      "category": "agent-security",
+      "tags": [
+        "mcp",
+        "task-scoped-authorization",
+        "runtime-defense"
+      ],
+      "summary": "用任务级凭证约束模型上下文协议的工具与资源调用，并评估语义审查和来源追踪。",
+      "caveat": "固定调用和回放测的是防护层；自动签发后的正常任务完成率及人工审批误判尚未测量。",
+      "reading_scope": "arXiv v1 第 IV、VI、VII 节，表 VI、VII 与图 3；一作单位由作者个人页核对",
+      "canonical_url": "https://arxiv.org/abs/2612.03586",
+      "institution_source": "https://ridwanamure.com/",
+      "added_date": "2026-12-05",
+      "updated_date": "2026-12-05",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.03586"
         }
       ]
     }
