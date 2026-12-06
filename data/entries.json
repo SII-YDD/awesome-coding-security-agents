@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "entries": [
     {
       "id": "reviewbench",
@@ -5171,6 +5171,125 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.03586"
+        }
+      ]
+    },
+    {
+      "id": "compose-multi-repository-code-migrations",
+      "paper_id": "2612.06202",
+      "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+      "institution": "Microsoft CoreAI",
+      "first_author": "Pantazis Deligiannis",
+      "publication_date": "2026-12-04",
+      "category": "software-engineering",
+      "tags": [
+        "multi-repository",
+        "code-migration",
+        "human-review"
+      ],
+      "summary": "用统一契约协调多个仓库的代码迁移，按实际验证结果和重复改动组织人工审查。",
+      "caveat": "一个内部 SDK 案例和十个历史案例；首轮耗时不含准备、专家复核或后续迭代。",
+      "reading_scope": "arXiv v1 第 2 至 6 节、图 3 与图 7，官方代码仓库说明",
+      "canonical_url": "https://arxiv.org/abs/2612.06202",
+      "institution_source": "https://arxiv.org/html/2612.06202v1",
+      "added_date": "2026-12-06",
+      "updated_date": "2026-12-06",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.06202"
+        },
+        {
+          "kind": "code",
+          "label": "微软官方代码",
+          "url": "https://github.com/microsoft/compose"
+        }
+      ]
+    },
+    {
+      "id": "harnesstax-coding-agent-runtime-cost",
+      "paper_id": "2612.05657",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "institution": "UC Berkeley",
+      "first_author": "Melissa Z. Pan",
+      "publication_date": "2026-09-16",
+      "research_update_date": "2026-12-04",
+      "category": "coding-agents",
+      "tags": [
+        "agent-harness",
+        "cost",
+        "component-ablation"
+      ],
+      "summary": "在相同模型与任务上比较编程智能体运行框架，并逐项分析工具和上下文机制的开销。",
+      "caveat": "公开基准可能被模型见过；跨框架接口转换和配置会影响结果，部分组件对照仅十五道题。",
+      "reading_scope": "arXiv v1 第 3 至 9 节、图 1、表 1、附录 B 与 D；对照 9 月 16 日原始博客",
+      "canonical_url": "https://arxiv.org/abs/2612.05657",
+      "institution_source": "https://arxiv.org/pdf/2612.05657v1",
+      "added_date": "2026-12-06",
+      "updated_date": "2026-12-06",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.05657"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者数据集",
+          "url": "https://huggingface.co/datasets/melissapan/harnesstax"
+        },
+        {
+          "kind": "blog",
+          "label": "9 月首发技术博客",
+          "url": "https://arena.ai/blog/coding-agents-harness-tax"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目页",
+          "url": "https://harnesstax.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "turf-outcome-grounded-agent-uncertainty",
+      "paper_id": "2612.04571",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "institution": "UT Dallas",
+      "first_author": "Tianhao Wang",
+      "publication_date": "2026-12-04",
+      "category": "agent-security",
+      "tags": [
+        "tool-use",
+        "reliability",
+        "uncertainty-quantification"
+      ],
+      "summary": "融合多次执行的可观测结果与文本分歧，对工具型智能体的任务失败风险排序。",
+      "caveat": "排序目标是完整采样池聚合结果的失败标签；重复一致的错误可能被低估，离线节省不等于线上费用。",
+      "reading_scope": "arXiv v1 第 3 至 6 节、表 2 与 3、附录 A.2 和 C.5、官方离线复现说明",
+      "canonical_url": "https://arxiv.org/abs/2612.04571",
+      "institution_source": "https://arxiv.org/html/2612.04571v1",
+      "added_date": "2026-12-06",
+      "updated_date": "2026-12-06",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.04571"
+        },
+        {
+          "kind": "code",
+          "label": "官方代码与离线数值数据",
+          "url": "https://github.com/Mtigeroffsay/TURF"
         }
       ]
     }
