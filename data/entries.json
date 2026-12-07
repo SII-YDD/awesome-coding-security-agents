@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "entries": [
     {
       "id": "reviewbench",
@@ -5290,6 +5290,109 @@
           "kind": "code",
           "label": "官方代码与离线数值数据",
           "url": "https://github.com/Mtigeroffsay/TURF"
+        }
+      ]
+    },
+    {
+      "id": "prevision-product-world-model-coding-agents",
+      "paper_id": "2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "institution": "Shanghai Jiao Tong University",
+      "first_author": "Qingyao Li",
+      "publication_date": "2026-12-04",
+      "category": "coding-agents",
+      "tags": [
+        "world-model",
+        "coding-agent-training",
+        "repository-repair"
+      ],
+      "summary": "在编程智能体的训练轨迹中加入经验证的测试与渲染预测，评估它能否据此改进修复。",
+      "caveat": "只在单一底座与教师模型组合中训练；评测限于可建立渲染探针的仓库任务。",
+      "reading_scope": "arXiv v1 第 2 至 5 节、表 1 与 2、附录 B 与 C，官方代码及基准数据说明",
+      "canonical_url": "https://arxiv.org/abs/2612.04946",
+      "institution_source": "https://arxiv.org/html/2612.04946v1",
+      "added_date": "2026-12-07",
+      "updated_date": "2026-12-07",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.04946"
+        },
+        {
+          "kind": "code",
+          "label": "官方训练与评测代码",
+          "url": "https://github.com/SIMONLQY/PreVision"
+        },
+        {
+          "kind": "artifacts",
+          "label": "ProWM-Bench 数据与评分器",
+          "url": "https://huggingface.co/datasets/simonlqy/ProWM-Bench"
+        }
+      ]
+    },
+    {
+      "id": "tcg-test-centric-code-generation",
+      "paper_id": "2612.05192",
+      "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
+      "institution": "Tianjin University",
+      "first_author": "Chaohang Wen",
+      "publication_date": "2026-12-04",
+      "category": "software-engineering",
+      "tags": [
+        "test-generation",
+        "property-based-testing",
+        "program-repair"
+      ],
+      "summary": "生成单元测试与性质测试，交叉核查后将测试用于理解要求、验证代码和定位修复。",
+      "caveat": "正确性增益随基准和模型而变；生成测试之间可能共享错误假设，SWE-bench 部分仅抽样百题。",
+      "reading_scope": "arXiv v1 第 2 至 4 节、方法图及表 1 至 3，PDF 署名",
+      "canonical_url": "https://arxiv.org/abs/2612.05192",
+      "institution_source": "https://arxiv.org/html/2612.05192v1",
+      "added_date": "2026-12-07",
+      "updated_date": "2026-12-07",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.05192"
+        }
+      ]
+    },
+    {
+      "id": "specbridge-natural-language-formalization-plans",
+      "paper_id": "2612.01482",
+      "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+      "institution": "NUS",
+      "first_author": "Wenjie Zhang",
+      "publication_date": "2026-12-01",
+      "category": "formal-verification",
+      "tags": [
+        "lean",
+        "specification-synthesis",
+        "formal-verification"
+      ],
+      "summary": "先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。",
+      "caveat": "现有评测为单函数输入输出规格；实例级证明检验构造义务，不能证实完整规格等价。",
+      "reading_scope": "arXiv v1 第 2 至 5 节、表 1 至 4、附录 B 至 D，PDF 作者页与接收标注",
+      "canonical_url": "https://arxiv.org/abs/2612.01482",
+      "institution_source": "https://arxiv.org/html/2612.01482v1",
+      "added_date": "2026-12-07",
+      "updated_date": "2026-12-07",
+      "type": "arXiv 预印本 · 论文标注 NeurIPS 2026 已接收",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.01482"
         }
       ]
     }

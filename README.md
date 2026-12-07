@@ -7,21 +7,21 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-138-6366f1?style=flat-square" alt="Papers and blogs: 138"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--06-14b8a6?style=flat-square" alt="Updated: 2026-12-06"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-141-6366f1?style=flat-square" alt="Papers and blogs: 141"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--07-14b8a6?style=flat-square" alt="Updated: 2026-12-07"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>36 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>44 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>37 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>45 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
     <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>32 entries</sub></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>11 entries</sub></td>
+    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>12 entries</sub></td>
   </tr>
 </table>
 
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-06.md"><b>2026-12-06</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-07.md"><b>2026-12-07</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>UC Berkeley</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.05657">HarnessTax: How Much Does the Harness Matter for Coding Agents?</a></b><br><br>在相同模型与任务上比较编程智能体运行框架，并逐项分析工具和上下文机制的开销。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.05657">Paper</a><br><a href="https://huggingface.co/datasets/melissapan/harnesstax">Artifacts</a><br><a href="https://arena.ai/blog/coding-agents-harness-tax">Blog</a><br><a href="https://harnesstax.github.io/">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Microsoft CoreAI</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06202">Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations</a></b><br><br>用统一契约协调多个仓库的代码迁移，按实际验证结果和重复改动组织人工审查。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06202">Paper</a><br><a href="https://github.com/microsoft/compose">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>UT Dallas</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04571">TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents</a></b><br><br>融合多次执行的可观测结果与文本分歧，对工具型智能体的任务失败风险排序。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04571">Paper</a><br><a href="https://github.com/Mtigeroffsay/TURF">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Shanghai Jiao Tong University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04946">Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</a></b><br><br>在编程智能体的训练轨迹中加入经验证的测试与渲染预测，评估它能否据此改进修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04946">Paper</a><br><a href="https://github.com/SIMONLQY/PreVision">Code</a><br><a href="https://huggingface.co/datasets/simonlqy/ProWM-Bench">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Tianjin University</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.05192">Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization</a></b><br><br>生成单元测试与性质测试，交叉核查后将测试用于理解要求、验证代码和定位修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.05192">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01482">SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</a></b><br><br>先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01482">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Shanghai Jiao Tong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04946" title="Predict the Product, Not the Observation: Product-Level World Models for Coding Agents">Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</a></b><br><br>在编程智能体的训练轨迹中加入经验证的测试与渲染预测，评估它能否据此改进修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04946">Paper</a><br><a href="https://github.com/SIMONLQY/PreVision">Code</a><br><a href="https://huggingface.co/datasets/simonlqy/ProWM-Bench">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>CUHK</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03336" title="ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</a></b><br><br>把真实仓库构造成按规格实现和按可观测行为重建的两类编程训练任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03336">Paper</a><br><a href="https://github.com/LegoX/ProgramGen">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>Amazon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04613" title="Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></b><br><br>将编程智能体的补丁规模和文件范围与参考修复对照，并评估最小改动提示。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04613">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.02442" title="Freehand: The Bitter Lesson Comes to Agent Harnesses">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></b><br><br>把执行节奏与上下文管理交给模型，对照五个基准测量任务得分、成本与耗时。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02442">Paper</a><br><a href="https://github.com/microsoft/FreeHand">Code</a><br><a href="https://microsoft.github.io/FreeHand/">Project</a></td></tr>
@@ -97,6 +98,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Tianjin University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.05192" title="Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization">Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization</a></b><br><br>生成单元测试与性质测试，交叉核查后将测试用于理解要求、验证代码和定位修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.05192">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Microsoft CoreAI</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06202" title="Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations">Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations</a></b><br><br>用统一契约协调多个仓库的代码迁移，按实际验证结果和重复改动组织人工审查。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06202">Paper</a><br><a href="https://github.com/microsoft/compose">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>HU Berlin</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04314" title="ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions">ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</a></b><br><br>为编程任务构造含糊、缺失及矛盾的规格，评估助手追问后代码的正确性与交互成本。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04314">Paper</a><br><a href="https://github.com/serval-uni-lu/clarification-competition/">Code</a><br><a href="https://serval-uni-lu.github.io/clarification-competition/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Hasso Plattner Institute</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01514" title="Mighty Models, Terrible Teammates">Mighty Models, Terrible Teammates</a></b><br><br>用带私有约束的工程协作与中途替换实验，测量交接遗漏怎样影响接手完成率。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01514">Paper</a><br><a href="https://github.com/gkaissis/mighty-models-terrible-teammates">Code</a><br><a href="https://gkaissis.github.io/mighty-models-terrible-teammates/">Project</a></td></tr>
@@ -222,6 +224,7 @@
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>OpenKedge Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03493" title="Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></b><br><br>用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03493">Paper</a><br><a href="https://github.com/openkedge/kedgespec">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01482" title="SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task">SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</a></b><br><br>先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01482">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-01</code><br><sub>Nanjing University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.01743" title="VeriBase: Automated Construction of Theorem Libraries for Software Verification">VeriBase: Automated Construction of Theorem Libraries for Software Verification</a></b><br><br>从成功验证的程序中联合泛化代码与定理，经合并整理和 Lean 检查构建可复用的软件证明库。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.01743">Paper</a><br><a href="https://github.com/zzhisthebest/Veribase">Code</a><br><a href="https://github.com/zzhisthebest/Veribase/tree/main/libraries">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-10-22</code><br><sub>Anthropic</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/research/formal-verification" title="LLMs are making formal software verification feasible at a much larger scale">LLMs are making formal software verification feasible at a much larger scale</a></b><br><br>将模糊测试入口转为二进制规格，让 Claude 修补代码并生成可由 Rocq 检查的安全证明。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/research/formal-verification">Blog</a><br><a href="https://github.com/theorem-labs/rocq-linux-process-semantics">Code</a><br><a href="https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf">Artifacts</a><br><a href="https://github.com/theorem-labs/oss-verify-proofs">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-05-26</code><br><sub>CMU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2605.26457" title="Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization">Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization</a></b><br><br>把模型生成的 Verus 规格变成可执行判定器，用竞赛测试与反例评测规格是否忠实题意。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2605.26457">Paper</a><br><a href="https://github.com/formal-verif-is-cool/verus-spec-gym">Code</a></td></tr>
