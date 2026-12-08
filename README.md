@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-141-6366f1?style=flat-square" alt="Papers and blogs: 141"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--07-14b8a6?style=flat-square" alt="Updated: 2026-12-07"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-144-6366f1?style=flat-square" alt="Papers and blogs: 144"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--08-14b8a6?style=flat-square" alt="Updated: 2026-12-08"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>37 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>45 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>38 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>46 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>32 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>33 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>12 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-07.md"><b>2026-12-07</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-08.md"><b>2026-12-08</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Shanghai Jiao Tong University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04946">Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</a></b><br><br>在编程智能体的训练轨迹中加入经验证的测试与渲染预测，评估它能否据此改进修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04946">Paper</a><br><a href="https://github.com/SIMONLQY/PreVision">Code</a><br><a href="https://huggingface.co/datasets/simonlqy/ProWM-Bench">Artifacts</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Tianjin University</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.05192">Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization</a></b><br><br>生成单元测试与性质测试，交叉核查后将测试用于理解要求、验证代码和定位修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.05192">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01482">SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</a></b><br><br>先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01482">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Mila</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07455">Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</a></b><br><br>把有可重放证据的修复经验写入私有记忆，并通过独立评估验证可共享技能。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07455">Paper</a><br><a href="https://github.com/sai-foundation/s-code">Code</a><br><a href="https://al2wang.github.io/s-code/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Peking University</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07307">ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></b><br><br>用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07307">Paper</a><br><a href="https://github.com/PeiYangLiu/GoodCodeBench">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>NVIDIA</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06798">Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels</a></b><br><br>通过功能测试的 CUDA 内核仍有运行时安全问题，优化过程中重复加入检查可降低风险。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06798">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>Mila</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07455" title="Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents">Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</a></b><br><br>把有可重放证据的修复经验写入私有记忆，并通过独立评估验证可共享技能。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07455">Paper</a><br><a href="https://github.com/sai-foundation/s-code">Code</a><br><a href="https://al2wang.github.io/s-code/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Shanghai Jiao Tong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04946" title="Predict the Product, Not the Observation: Product-Level World Models for Coding Agents">Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</a></b><br><br>在编程智能体的训练轨迹中加入经验证的测试与渲染预测，评估它能否据此改进修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04946">Paper</a><br><a href="https://github.com/SIMONLQY/PreVision">Code</a><br><a href="https://huggingface.co/datasets/simonlqy/ProWM-Bench">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>CUHK</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03336" title="ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents">ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents</a></b><br><br>把真实仓库构造成按规格实现和按可观测行为重建的两类编程训练任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03336">Paper</a><br><a href="https://github.com/LegoX/ProgramGen">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>Amazon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04613" title="Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></b><br><br>将编程智能体的补丁规模和文件范围与参考修复对照，并评估最小改动提示。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04613">Paper</a></td></tr>
@@ -98,6 +99,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>Peking University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07307" title="ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews">ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></b><br><br>用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07307">Paper</a><br><a href="https://github.com/PeiYangLiu/GoodCodeBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Tianjin University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.05192" title="Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization">Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization</a></b><br><br>生成单元测试与性质测试，交叉核查后将测试用于理解要求、验证代码和定位修复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.05192">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>Microsoft CoreAI</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06202" title="Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations">Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations</a></b><br><br>用统一契约协调多个仓库的代码迁移，按实际验证结果和重复改动组织人工审查。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06202">Paper</a><br><a href="https://github.com/microsoft/compose">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>HU Berlin</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04314" title="ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions">ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</a></b><br><br>为编程任务构造含糊、缺失及矛盾的规格，评估助手追问后代码的正确性与交互成本。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04314">Paper</a><br><a href="https://github.com/serval-uni-lu/clarification-competition/">Code</a><br><a href="https://serval-uni-lu.github.io/clarification-competition/">Project</a></td></tr>
@@ -180,6 +182,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>NVIDIA</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06798" title="Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels">Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels</a></b><br><br>通过功能测试的 CUDA 内核仍有运行时安全问题，优化过程中重复加入检查可降低风险。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06798">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-04</code><br><sub>UT Dallas</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.04571" title="TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents">TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents</a></b><br><br>融合多次执行的可观测结果与文本分歧，对工具型智能体的任务失败风险排序。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.04571">Paper</a><br><a href="https://github.com/Mtigeroffsay/TURF">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>UA Little Rock</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03586" title="Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls">Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls</a></b><br><br>用任务级凭证约束模型上下文协议的工具与资源调用，并评估语义审查和来源追踪。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03586">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>Independent Researchers</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01881" title="EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</a></b><br><br>用 PostgreSQL 的最终状态评估任务完成和写入安全，在模拟环境中对照七种运行时保护。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01881">Paper</a></td></tr>

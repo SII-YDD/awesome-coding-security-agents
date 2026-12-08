@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "entries": [
     {
       "id": "reviewbench",
@@ -5393,6 +5393,114 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.01482"
+        }
+      ]
+    },
+    {
+      "id": "reviewbench-m-maintainability-reviews",
+      "paper_id": "2612.07307",
+      "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "institution": "Peking University",
+      "first_author": "Peiyang Liu",
+      "category": "software-engineering",
+      "tags": [
+        "maintainability",
+        "code-review",
+        "benchmark"
+      ],
+      "summary": "用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。",
+      "caveat": "二阶段由模型评审投票，有分歧与模型偏好；公开任务还存在训练数据重合的可能。",
+      "reading_scope": "arXiv v1 的基准构建、两阶段评估、通过率与评审分歧实验，作者页和公开基准仓库",
+      "publication_date": "2026-12-07",
+      "canonical_url": "https://arxiv.org/abs/2612.07307",
+      "institution_source": "https://arxiv.org/pdf/2612.07307v1",
+      "added_date": "2026-12-08",
+      "updated_date": "2026-12-08",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.07307"
+        },
+        {
+          "kind": "code",
+          "label": "GoodCodeBench",
+          "url": "https://github.com/PeiYangLiu/GoodCodeBench"
+        }
+      ]
+    },
+    {
+      "id": "correct-but-unsafe-cuda-kernels",
+      "paper_id": "2612.06798",
+      "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+      "institution": "NVIDIA",
+      "first_author": "Mohamed Tarek Ibn Ziad",
+      "category": "agent-security",
+      "tags": [
+        "cuda",
+        "runtime-diagnostics",
+        "code-generation"
+      ],
+      "summary": "通过功能测试的 CUDA 内核仍有运行时安全问题，优化过程中重复加入检查可降低风险。",
+      "caveat": "缺陷检出率受输入、动态检查覆盖和硬件限制；安全干预实验只覆盖所选任务和模型。",
+      "reading_scope": "arXiv v1 的横截面实验、优化循环干预、性能比较与局限，PDF 作者页",
+      "publication_date": "2026-12-07",
+      "canonical_url": "https://arxiv.org/abs/2612.06798",
+      "institution_source": "https://arxiv.org/pdf/2612.06798v1",
+      "added_date": "2026-12-08",
+      "updated_date": "2026-12-08",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.06798"
+        }
+      ]
+    },
+    {
+      "id": "s-code-verified-experience-shared-skills",
+      "paper_id": "2612.07455",
+      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "institution": "Mila",
+      "first_author": "Guangyuan Wang",
+      "category": "coding-agents",
+      "tags": [
+        "memory",
+        "skill-reuse",
+        "evaluation"
+      ],
+      "summary": "把有可重放证据的修复经验写入私有记忆，并通过独立评估验证可共享技能。",
+      "caveat": "优势主要相对无记忆基线确立；与同轨迹摘要的差值不确定，且效果依赖任务相似度。",
+      "reading_scope": "arXiv v1 的经验准入、共享技能评估、配对结果及适用范围，PDF 作者页、项目与代码",
+      "publication_date": "2026-12-07",
+      "canonical_url": "https://arxiv.org/abs/2612.07455",
+      "institution_source": "https://arxiv.org/pdf/2612.07455v1",
+      "added_date": "2026-12-08",
+      "updated_date": "2026-12-08",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.07455"
+        },
+        {
+          "kind": "code",
+          "label": "S-Code",
+          "url": "https://github.com/sai-foundation/s-code"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目页",
+          "url": "https://al2wang.github.io/s-code/"
         }
       ]
     }
