@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "entries": [
     {
       "id": "reviewbench",
@@ -5501,6 +5501,109 @@
           "kind": "project",
           "label": "作者项目页",
           "url": "https://al2wang.github.io/s-code/"
+        }
+      ]
+    },
+    {
+      "id": "short-branching-early-resolvability",
+      "paper_id": "2612.08921",
+      "title": "Short Branching: Revealing Early Resolvability in Software Engineering Agents",
+      "institution": "POSTECH",
+      "first_author": "Minjae Gwon",
+      "category": "coding-agents",
+      "tags": [
+        "debugging",
+        "evaluation",
+        "agent-efficiency"
+      ],
+      "summary": "在软件代理的历史执行中抽样短编辑分支，检验它何时已掌握足以修复问题的信息。",
+      "caveat": "离线依赖基准测试回选分支，短路径轮数不等于上线节约的成本或时延。",
+      "reading_scope": "arXiv v1 作者信息、第 3 至 5 节、表 1 至 4、附录的环境和分支设置",
+      "publication_date": "2026-12-08",
+      "canonical_url": "https://arxiv.org/abs/2612.08921",
+      "institution_source": "https://arxiv.org/html/2612.08921v1",
+      "added_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.08921"
+        }
+      ]
+    },
+    {
+      "id": "agent-integrations-failure-identity",
+      "paper_id": "2612.10809",
+      "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+      "institution": "Tongji University",
+      "first_author": "Tairan Dan",
+      "category": "software-engineering",
+      "tags": [
+        "tool-integration",
+        "contract-testing",
+        "failure-handling"
+      ],
+      "summary": "对照协议约定与实际运行轨迹，检验代理框架转换工具响应时能否保留失败状态。",
+      "caveat": "定向抽样与固定版本限制了结果外推，单一静态审读与运行记录仅覆盖首个状态消费者。",
+      "reading_scope": "arXiv v1 作者及接收信息、第三至八节、表 III 至 V 与 X，作者公开实验材料说明",
+      "type": "arXiv 预印本 · 作者标注 SANER 2027 Research Track 已接收",
+      "publication_date": "2026-12-08",
+      "canonical_url": "https://arxiv.org/abs/2612.10809",
+      "institution_source": "https://arxiv.org/html/2612.10809v1",
+      "added_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.10809"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者实验材料",
+          "url": "https://github.com/chuzhitairan/failure-identity-preservation"
+        }
+      ]
+    },
+    {
+      "id": "rudderbench-dynamic-control",
+      "paper_id": "2612.09477",
+      "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+      "institution": "IIE, CAS",
+      "first_author": "Lijia Lv",
+      "category": "agent-security",
+      "tags": [
+        "authorization",
+        "agent-evaluation",
+        "audit-logs"
+      ],
+      "summary": "把业务任务改造成授权条件不同的配对场景，用行动日志评估代理能否响应权限变化。",
+      "caveat": "结果依赖模拟工具的保护范围，有少量缺失轨迹，部分模型的两组推理档或访问条件有差异。",
+      "reading_scope": "arXiv v1 作者信息、第 3、5、6、9 节与表 2 至 4，作者基准和公开材料说明",
+      "publication_date": "2026-12-08",
+      "canonical_url": "https://arxiv.org/abs/2612.09477",
+      "institution_source": "https://arxiv.org/html/2612.09477v1",
+      "added_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.09477"
+        },
+        {
+          "kind": "code",
+          "label": "作者基准与评分代码",
+          "url": "https://github.com/Yummy416/RudderBench"
         }
       ]
     }
