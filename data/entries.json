@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "entries": [
     {
       "id": "reviewbench",
@@ -5399,7 +5399,7 @@
     {
       "id": "reviewbench-m-maintainability-reviews",
       "paper_id": "2612.07307",
-      "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
       "institution": "Peking University",
       "first_author": "Peiyang Liu",
       "category": "software-engineering",
@@ -5410,12 +5410,12 @@
       ],
       "summary": "用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。",
       "caveat": "二阶段由模型评审投票，有分歧与模型偏好；公开任务还存在训练数据重合的可能。",
-      "reading_scope": "arXiv v1 的基准构建、两阶段评估、通过率与评审分歧实验，作者页和公开基准仓库",
+      "reading_scope": "arXiv v1 的基准构建、两阶段评估、通过率与评审分歧实验，作者页和公开基准仓库；v3 核对新版标题、作者信息、表 5–6 和修订后的计数",
       "publication_date": "2026-12-07",
       "canonical_url": "https://arxiv.org/abs/2612.07307",
-      "institution_source": "https://arxiv.org/pdf/2612.07307v1",
+      "institution_source": "https://arxiv.org/html/2612.07307v3",
       "added_date": "2026-12-08",
-      "updated_date": "2026-12-08",
+      "updated_date": "2026-12-10",
       "type": "arXiv 预印本",
       "publication_kind": "paper",
       "evidence_status": "author-reported",
@@ -5430,7 +5430,8 @@
           "label": "GoodCodeBench",
           "url": "https://github.com/PeiYangLiu/GoodCodeBench"
         }
-      ]
+      ],
+      "revision_note": "12 月 8 日修订为 GoodCodeBench，表 5–6 更新为 1,172/1,300 通过基础检查、570/1,300 获三位评审一致批准。基础检查通过后评审未过为 602/1,172（51.4%，按表计算；摘要列为 51.5%）。首发和首次收录日期沿用原记录。"
     },
     {
       "id": "correct-but-unsafe-cuda-kernels",
@@ -5604,6 +5605,110 @@
           "kind": "code",
           "label": "作者基准与评分代码",
           "url": "https://github.com/Yummy416/RudderBench"
+        }
+      ]
+    },
+    {
+      "id": "specbench-specification-driven-repository-generation",
+      "paper_id": "2612.13254",
+      "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+      "institution": "AIDATA, Alibaba Group",
+      "first_author": "Chuan Xiao",
+      "publication_date": "2026-12-09",
+      "category": "coding-agents",
+      "tags": [
+        "benchmark",
+        "repository-generation",
+        "specification"
+      ],
+      "summary": "用行为规格和独立隐藏测试衡量编码代理从空目录交付完整仓库的能力。",
+      "caveat": "每种配置每题只运行一次，置信区间反映任务差异；测试仅覆盖列明的行为。",
+      "reading_scope": "arXiv v1 PDF 作者页，正文第 3 至 5 节、成本图、附录 F 至 I 与作者项目页",
+      "institution_source": "https://arxiv.org/pdf/2612.13254v1",
+      "code_access_status": "作者项目页将代码标为 Code soon。",
+      "canonical_url": "https://arxiv.org/abs/2612.13254",
+      "added_date": "2026-12-10",
+      "updated_date": "2026-12-10",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "论文原文",
+          "url": "https://arxiv.org/abs/2612.13254"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目与榜单",
+          "url": "https://openenvision.org/Spec2Repo/"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents-social-sciences-randomized-trial",
+      "title": "Coding agents in the social sciences",
+      "institution": "University of Kentucky",
+      "first_author": "Thomas Lyttelton",
+      "publication_date": "2026-12-07",
+      "category": "software-engineering",
+      "tags": [
+        "field-experiment",
+        "research-software",
+        "productivity"
+      ],
+      "summary": "通过随机提供编码代理账号和半年随访，估计研究项目启动及论文产出的变化。",
+      "caveat": "招募样本和随访限制外推；研究项目与论文数量包含自报，论文质量来自模型评分。",
+      "reading_scope": "12 月工作论文首页、实验设计、图 1 和图 3、补充方法与失访分析，并核对同日作者博客",
+      "type": "工作论文",
+      "canonical_url": "https://www.anthropic.com/research/working-papers/2026-03",
+      "institution_source": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "added_date": "2026-12-10",
+      "updated_date": "2026-12-10",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "论文原文",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03"
+        },
+        {
+          "kind": "blog",
+          "label": "作者研究博客",
+          "url": "https://www.anthropic.com/research/social-science-rct"
+        }
+      ]
+    },
+    {
+      "id": "srguard-tool-call-provenance-audit",
+      "paper_id": "2612.12436",
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "institution": "HIT Shenzhen",
+      "first_author": "Qiang Yu",
+      "publication_date": "2026-12-09",
+      "category": "agent-security",
+      "tags": [
+        "tool-call-auditing",
+        "authorization",
+        "prompt-injection-defense"
+      ],
+      "summary": "用独立审核模型和来源核对监控代理工具调用，在执行前拦截来历不明的高风险指令。",
+      "caveat": "模拟任务、剔除运行错误的攻击指标和额外调用成本都限制结果外推；无攻击时任务完成率也下降。",
+      "reading_scope": "arXiv v1 PDF 作者页，正文防护架构、主实验、成本和局限，作者公开仓库说明",
+      "institution_source": "https://arxiv.org/pdf/2612.12436v1",
+      "code_access_status": "作者仓库说明列出防护代理组件，独立访问该组件未核实。",
+      "canonical_url": "https://arxiv.org/abs/2612.12436",
+      "added_date": "2026-12-10",
+      "updated_date": "2026-12-10",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "论文原文",
+          "url": "https://arxiv.org/abs/2612.12436"
         }
       ]
     }
