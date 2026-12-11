@@ -7,21 +7,21 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-150-6366f1?style=flat-square" alt="Papers and blogs: 150"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--10-14b8a6?style=flat-square" alt="Updated: 2026-12-10"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-153-6366f1?style=flat-square" alt="Papers and blogs: 153"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--11-14b8a6?style=flat-square" alt="Updated: 2026-12-11"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>40 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>48 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>49 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>35 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>36 entries</sub></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>12 entries</sub></td>
+    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>13 entries</sub></td>
   </tr>
 </table>
 
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-10.md"><b>2026-12-10</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-11.md"><b>2026-12-11</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>AIDATA, Alibaba Group</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.13254">SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation</a></b><br><br>用行为规格和独立隐藏测试衡量编码代理从空目录交付完整仓库的能力。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.13254">Paper</a><br><a href="https://openenvision.org/Spec2Repo/">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>University of Kentucky</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/research/working-papers/2026-03">Coding agents in the social sciences</a></b><br><br>通过随机提供编码代理账号和半年随访，估计研究项目启动及论文产出的变化。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/research/working-papers/2026-03">Paper</a><br><a href="https://www.anthropic.com/research/social-science-rct">Blog</a></td></tr>
-    <tr><td align="center" valign="middle"><b>HIT Shenzhen</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.12436">SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</a></b><br><br>用独立审核模型和来源核对监控代理工具调用，在执行前拦截来历不明的高风险指令。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.12436">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Eon</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14604">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a></b><br><br>在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14604">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14628">Which Rules Govern Which Actions: Specification Modeling of Agent Skills</a></b><br><br>结合静态分析、模型与人工审阅，追踪代理技能内动作受哪些明确规则约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14628">Paper</a><br><a href="https://github.com/luan-xiaokun/remit">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>UC Berkeley</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -101,6 +101,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>Eon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14604" title="Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a></b><br><br>在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14604">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>Tongji University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.10809" title="When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations">When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations</a></b><br><br>对照协议约定与实际运行轨迹，检验代理框架转换工具响应时能否保留失败状态。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.10809">Paper</a><br><a href="https://github.com/chuzhitairan/failure-identity-preservation">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>Peking University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07307" title="GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews">GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></b><br><br>用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07307">Paper</a><br><a href="https://github.com/PeiYangLiu/GoodCodeBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>University of Kentucky</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/research/working-papers/2026-03" title="Coding agents in the social sciences">Coding agents in the social sciences</a></b><br><br>通过随机提供编码代理账号和半年随访，估计研究项目启动及论文产出的变化。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/research/working-papers/2026-03">Paper</a><br><a href="https://www.anthropic.com/research/social-science-rct">Blog</a></td></tr>
@@ -186,6 +187,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14628" title="Which Rules Govern Which Actions: Specification Modeling of Agent Skills">Which Rules Govern Which Actions: Specification Modeling of Agent Skills</a></b><br><br>结合静态分析、模型与人工审阅，追踪代理技能内动作受哪些明确规则约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14628">Paper</a><br><a href="https://github.com/luan-xiaokun/remit">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-09</code><br><sub>HIT Shenzhen</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.12436" title="SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents">SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</a></b><br><br>用独立审核模型和来源核对监控代理工具调用，在执行前拦截来历不明的高风险指令。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.12436">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>IIE, CAS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.09477" title="RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents">RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents</a></b><br><br>把业务任务改造成授权条件不同的配对场景，用行动日志评估代理能否响应权限变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.09477">Paper</a><br><a href="https://github.com/Yummy416/RudderBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>NVIDIA</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.06798" title="Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels">Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels</a></b><br><br>通过功能测试的 CUDA 内核仍有运行时安全问题，优化过程中重复加入检查可降低风险。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.06798">Paper</a></td></tr>
@@ -232,6 +234,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>UC Berkeley</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408" title="Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>OpenKedge Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03493" title="Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></b><br><br>用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03493">Paper</a><br><a href="https://github.com/openkedge/kedgespec">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01482" title="SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task">SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</a></b><br><br>先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01482">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-11-01</code><br><sub>Nanjing University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2611.01743" title="VeriBase: Automated Construction of Theorem Libraries for Software Verification">VeriBase: Automated Construction of Theorem Libraries for Software Verification</a></b><br><br>从成功验证的程序中联合泛化代码与定理，经合并整理和 Lean 检查构建可复用的软件证明库。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2611.01743">Paper</a><br><a href="https://github.com/zzhisthebest/Veribase">Code</a><br><a href="https://github.com/zzhisthebest/Veribase/tree/main/libraries">Artifacts</a></td></tr>

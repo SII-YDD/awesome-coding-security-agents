@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "entries": [
     {
       "id": "reviewbench",
@@ -5709,6 +5709,105 @@
           "kind": "paper",
           "label": "论文原文",
           "url": "https://arxiv.org/abs/2612.12436"
+        }
+      ]
+    },
+    {
+      "id": "production-ci-test-failure-diagnosis-repair",
+      "paper_id": "2612.14604",
+      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+      "institution": "Eon",
+      "first_author": "Moshe Atlow",
+      "category": "software-engineering",
+      "tags": [
+        "continuous-integration",
+        "test-repair",
+        "flaky-tests"
+      ],
+      "summary": "在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。",
+      "caveat": "单公司筛选后样本，无取消诊断的对照；共享基础设施可能使多轮结果相关。",
+      "reading_scope": "arXiv v1 作者页、第 II 至 VI 节、表 II、统计确认规则与第 VIII 节有效性限制",
+      "canonical_url": "https://arxiv.org/abs/2612.14604",
+      "institution_source": "https://arxiv.org/html/2612.14604v1",
+      "publication_date": "2026-12-10",
+      "added_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.14604"
+        }
+      ]
+    },
+    {
+      "id": "transformal-formal-repository-semantic-translation",
+      "paper_id": "2612.14408",
+      "title": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
+      "institution": "UC Berkeley",
+      "first_author": "Hantao Lou",
+      "category": "formal-verification",
+      "tags": [
+        "proof-assistants",
+        "counterexamples",
+        "repository-translation"
+      ],
+      "summary": "让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。",
+      "caveat": "没有找到反例仅反映检查范围；结果依赖源和目标值的正确对应，部分评分与反馈共享方法。",
+      "reading_scope": "arXiv v1 作者页、第 3 至 6 节、表 1、附录 C、F、G（评分与发布声明）",
+      "code_access_status": "论文列出作者代码与数据仓库，公开内容此次未核实。",
+      "canonical_url": "https://arxiv.org/abs/2612.14408",
+      "institution_source": "https://arxiv.org/html/2612.14408v1",
+      "publication_date": "2026-12-10",
+      "added_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.14408"
+        }
+      ]
+    },
+    {
+      "id": "remit-agent-skill-specification-modeling",
+      "paper_id": "2612.14628",
+      "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
+      "institution": "NUS",
+      "first_author": "Xiaokun Luan",
+      "category": "agent-security",
+      "tags": [
+        "agent-skills",
+        "authorization",
+        "static-analysis"
+      ],
+      "summary": "结合静态分析、模型与人工审阅，追踪代理技能内动作受哪些明确规则约束。",
+      "caveat": "问答准确率反映静态源文档模型，规则关系仍会漏检；无法据此验证运行时授权。",
+      "reading_scope": "arXiv v1 作者页、第 II 至 V、VIII 节，表 III 至 V，作者仓库及其材料范围说明",
+      "type": "arXiv 预印本 · 作者标注 SANER 2027 Agentic AI4SE 已接收",
+      "canonical_url": "https://arxiv.org/abs/2612.14628",
+      "institution_source": "https://arxiv.org/html/2612.14628v1",
+      "publication_date": "2026-12-10",
+      "added_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.14628"
+        },
+        {
+          "kind": "code",
+          "label": "作者实现与合成测试",
+          "url": "https://github.com/luan-xiaokun/remit"
         }
       ]
     }
