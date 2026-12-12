@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-153-6366f1?style=flat-square" alt="Papers and blogs: 153"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--11-14b8a6?style=flat-square" alt="Updated: 2026-12-11"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-156-6366f1?style=flat-square" alt="Papers and blogs: 156"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--12-14b8a6?style=flat-square" alt="Updated: 2026-12-12"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>40 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>49 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>41 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>50 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>36 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>37 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>13 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-11.md"><b>2026-12-11</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-12.md"><b>2026-12-12</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Eon</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14604">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a></b><br><br>在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14604">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14628">Which Rules Govern Which Actions: Specification Modeling of Agent Skills</a></b><br><br>结合静态分析、模型与人工审阅，追踪代理技能内动作受哪些明确规则约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14628">Paper</a><br><a href="https://github.com/luan-xiaokun/remit">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>UC Berkeley</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Stevens Institute of Technology</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17282">How AI Agents Refactor, and How We Perceive It</a></b><br><br>分析真实拉取请求中的重构操作、说明文字和评审活动，比较编码代理与人工提交的差异。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17282">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>USI</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.16085">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></b><br><br>改动自然语言规格后重新生成代码，检查现有测试是否能发现各条需求发生的变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16085">Paper</a><br><a href="https://github.com/dbr7/spec-mutation-artifact-public">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>UMass Amherst</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15715">What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security</a></b><br><br>记录网页元素的创建与修改来源，并用浏览器运行层的策略控制代理读取和操作。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15715">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>Stevens Institute of Technology</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17282" title="How AI Agents Refactor, and How We Perceive It">How AI Agents Refactor, and How We Perceive It</a></b><br><br>分析真实拉取请求中的重构操作、说明文字和评审活动，比较编码代理与人工提交的差异。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17282">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-09</code><br><sub>AIDATA, Alibaba Group</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.13254" title="SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation">SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation</a></b><br><br>用行为规格和独立隐藏测试衡量编码代理从空目录交付完整仓库的能力。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.13254">Paper</a><br><a href="https://openenvision.org/Spec2Repo/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>POSTECH</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.08921" title="Short Branching: Revealing Early Resolvability in Software Engineering Agents">Short Branching: Revealing Early Resolvability in Software Engineering Agents</a></b><br><br>在软件代理的历史执行中抽样短编辑分支，检验它何时已掌握足以修复问题的信息。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.08921">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>Mila</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07455" title="Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents">Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</a></b><br><br>把有可重放证据的修复经验写入私有记忆，并通过独立评估验证可共享技能。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07455">Paper</a><br><a href="https://github.com/sai-foundation/s-code">Code</a><br><a href="https://al2wang.github.io/s-code/">Project</a></td></tr>
@@ -101,6 +102,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>USI</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.16085" title="Rethinking Mutation Testing When the Natural Language Specification Is the Program">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></b><br><br>改动自然语言规格后重新生成代码，检查现有测试是否能发现各条需求发生的变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16085">Paper</a><br><a href="https://github.com/dbr7/spec-mutation-artifact-public">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>Eon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14604" title="Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a></b><br><br>在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14604">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>Tongji University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.10809" title="When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations">When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations</a></b><br><br>对照协议约定与实际运行轨迹，检验代理框架转换工具响应时能否保留失败状态。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.10809">Paper</a><br><a href="https://github.com/chuzhitairan/failure-identity-preservation">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-07</code><br><sub>Peking University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.07307" title="GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews">GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></b><br><br>用真实代码评审衡量跨仓库可维护性修复，联合检验既有测试和评审要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.07307">Paper</a><br><a href="https://github.com/PeiYangLiu/GoodCodeBench">Code</a></td></tr>
@@ -187,6 +189,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>UMass Amherst</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15715" title="What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security">What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security</a></b><br><br>记录网页元素的创建与修改来源，并用浏览器运行层的策略控制代理读取和操作。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15715">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14628" title="Which Rules Govern Which Actions: Specification Modeling of Agent Skills">Which Rules Govern Which Actions: Specification Modeling of Agent Skills</a></b><br><br>结合静态分析、模型与人工审阅，追踪代理技能内动作受哪些明确规则约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14628">Paper</a><br><a href="https://github.com/luan-xiaokun/remit">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-09</code><br><sub>HIT Shenzhen</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.12436" title="SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents">SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</a></b><br><br>用独立审核模型和来源核对监控代理工具调用，在执行前拦截来历不明的高风险指令。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.12436">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>IIE, CAS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.09477" title="RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents">RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents</a></b><br><br>把业务任务改造成授权条件不同的配对场景，用行动日志评估代理能否响应权限变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.09477">Paper</a><br><a href="https://github.com/Yummy416/RudderBench">Code</a></td></tr>

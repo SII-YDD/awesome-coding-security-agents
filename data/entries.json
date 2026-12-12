@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "entries": [
     {
       "id": "reviewbench",
@@ -5808,6 +5808,106 @@
           "kind": "code",
           "label": "作者实现与合成测试",
           "url": "https://github.com/luan-xiaokun/remit"
+        }
+      ]
+    },
+    {
+      "id": "specmut-natural-language-specification-mutation",
+      "paper_id": "2612.16085",
+      "title": "Rethinking Mutation Testing When the Natural Language Specification Is the Program",
+      "institution": "USI",
+      "first_author": "Jinhan Kim",
+      "category": "software-engineering",
+      "tags": [
+        "mutation-testing",
+        "specifications",
+        "test-adequacy"
+      ],
+      "summary": "改动自然语言规格后重新生成代码，检查现有测试是否能发现各条需求发生的变化。",
+      "caveat": "覆盖率受条款拆分、突变类型和生成器保真度约束；实验使用通过基线测试的单函数题。",
+      "reading_scope": "arXiv v1 作者页、第 III 至 VII 节、表 III 至 V、数据可用性，以及作者仓库 README",
+      "canonical_url": "https://arxiv.org/abs/2612.16085",
+      "publication_date": "2026-12-11",
+      "institution_source": "https://arxiv.org/html/2612.16085v1",
+      "added_date": "2026-12-12",
+      "updated_date": "2026-12-12",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.16085"
+        },
+        {
+          "kind": "code",
+          "label": "作者实现与实验材料",
+          "url": "https://github.com/dbr7/spec-mutation-artifact-public"
+        }
+      ]
+    },
+    {
+      "id": "agent-refactor-pull-request-review-dynamics",
+      "paper_id": "2612.17282",
+      "title": "How AI Agents Refactor, and How We Perceive It",
+      "institution": "Stevens Institute of Technology",
+      "first_author": "Eman Abdullah AlOmar",
+      "category": "coding-agents",
+      "tags": [
+        "refactoring",
+        "code-review",
+        "observational-study"
+      ],
+      "summary": "分析真实拉取请求中的重构操作、说明文字和评审活动，比较编码代理与人工提交的差异。",
+      "caveat": "观察性样本的项目与任务分布不均；等待或评论数量无法测量评审者实际投入。",
+      "reading_scope": "arXiv v1 作者页、第 3 至 6 节、表 12 至 14、数据可用性说明",
+      "code_access_status": "原文声明有复现包，独立公开入口此次未核实。",
+      "canonical_url": "https://arxiv.org/abs/2612.17282",
+      "publication_date": "2026-12-11",
+      "institution_source": "https://arxiv.org/html/2612.17282v1",
+      "added_date": "2026-12-12",
+      "updated_date": "2026-12-12",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.17282"
+        }
+      ]
+    },
+    {
+      "id": "provdom-browser-agent-execution-provenance",
+      "paper_id": "2612.15715",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "institution": "UMass Amherst",
+      "first_author": "Hyejun Jeong",
+      "category": "agent-security",
+      "tags": [
+        "browser-agents",
+        "provenance",
+        "tool-permissions"
+      ],
+      "summary": "记录网页元素的创建与修改来源，并用浏览器运行层的策略控制代理读取和操作。",
+      "caveat": "只记录直接执行来源；正当第三方内容可能被拦，实验任务少且浏览器原型有额外开销。",
+      "reading_scope": "arXiv v1 作者页、第 2、4、6 节、表 2 至 3，以及相关排序附录",
+      "code_access_status": "原文介绍 PageGraph 等底层组件；未核实到 ProvDOM 独立公开实现。",
+      "canonical_url": "https://arxiv.org/abs/2612.15715",
+      "publication_date": "2026-12-11",
+      "institution_source": "https://arxiv.org/html/2612.15715v1",
+      "added_date": "2026-12-12",
+      "updated_date": "2026-12-12",
+      "type": "arXiv 预印本",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.15715"
         }
       ]
     }
