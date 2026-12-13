@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "entries": [
     {
       "id": "reviewbench",
@@ -5908,6 +5908,120 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.15715"
+        }
+      ]
+    },
+    {
+      "id": "minimax-code-harness-efficiency",
+      "paper_id": "2612.13801",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "institution": "MiniMax",
+      "first_author": "MiniMax Code",
+      "publication_date": "2026-12-10",
+      "category": "coding-agents",
+      "tags": [
+        "agent-harness",
+        "context-management",
+        "cost-evaluation"
+      ],
+      "summary": "通过按需发现工具、稳定缓存前缀及合并工具步骤，测量编码代理运行框架的效率。",
+      "caveat": "八框架比较使用一个 M4 检查点、默认配置和单次评测；加权代币成本依赖价格假设。",
+      "reading_scope": "arXiv v1 署名、工具发现与缓存章节、§6.5 表 15、附录 D.2，以及作者代码仓库",
+      "type": "arXiv 技术报告",
+      "canonical_url": "https://arxiv.org/abs/2612.13801",
+      "institution_source": "https://arxiv.org/html/2612.13801v1",
+      "added_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.13801"
+        },
+        {
+          "kind": "code",
+          "label": "作者运行框架实现",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        }
+      ]
+    },
+    {
+      "id": "agentopt-multi-objective-model-assignment",
+      "paper_id": "2612.17228",
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "institution": "NYU",
+      "first_author": "Yueli He",
+      "publication_date": "2026-12-11",
+      "category": "coding-agents",
+      "tags": [
+        "model-routing",
+        "evaluation-budget",
+        "pareto-optimization"
+      ],
+      "summary": "根据少量实测任务逐步挑选模型组合，估计多角色代理工作流的质量与成本前沿。",
+      "caveat": "主要证据来自固定评测矩阵离线回放，留出集前沿可变化；上线成本和端到端时延需另测。",
+      "reading_scope": "arXiv v1 作者页、第 2 至 7 节、表 2、留出实验，作者运行库与伴随研究仓库",
+      "type": "arXiv 技术报告",
+      "canonical_url": "https://arxiv.org/abs/2612.17228",
+      "institution_source": "https://arxiv.org/html/2612.17228v1",
+      "added_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.17228"
+        },
+        {
+          "kind": "code",
+          "label": "作者运行库",
+          "url": "https://github.com/AgentOptimizer/agentopt"
+        },
+        {
+          "kind": "artifacts",
+          "label": "伴随研究实验材料",
+          "url": "https://github.com/AgentOptimizer/agentopt-research"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目页",
+          "url": "https://agentoptimizer.github.io/agentopt/"
+        }
+      ]
+    },
+    {
+      "id": "sink-scoped-control-trusted-reference-recovery",
+      "paper_id": "2612.15592",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "institution": "SKKU",
+      "first_author": "Geonwoo Kim",
+      "publication_date": "2026-12-11",
+      "category": "agent-security",
+      "tags": [
+        "tool-authorization",
+        "prompt-injection-defense",
+        "recovery"
+      ],
+      "summary": "在工具执行点验证敏感参数，并通过预先授权的任务引用找回正确目标。",
+      "caveat": "模拟任务预设可信引用和目标映射；仅评价指定参数，未测量真实环境的时延和授权映射取得。",
+      "reading_scope": "arXiv v1 署名、第 3 至 6 节、表 3 至 6、作者录用信息及公开材料检索",
+      "type": "arXiv 预印本 · 作者标注 ACM SAC 2027 已接收",
+      "code_access_status": "未核实到作者公开实现或 ScopeBench 独立入口。",
+      "canonical_url": "https://arxiv.org/abs/2612.15592",
+      "institution_source": "https://arxiv.org/html/2612.15592v1",
+      "added_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.15592"
         }
       ]
     }
