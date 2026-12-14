@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "entries": [
     {
       "id": "reviewbench",
@@ -6022,6 +6022,113 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.15592"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra-system-card-persistence-and-warnings",
+      "title": "GPT-6.3 Astra System Card",
+      "institution": "OpenAI",
+      "first_author": "OpenAI",
+      "category": "agent-security",
+      "tags": [
+        "long-horizon-agents",
+        "alignment-evaluation",
+        "stop-conditions"
+      ],
+      "summary": "用持续运行的编程评测和成对任务，测量代理继续解决问题与遵守停止边界的表现。",
+      "caveat": "长时编程和警告遵守为不同实验，警告多属于低风险情境，内部评测材料未完整公开。",
+      "reading_scope": "OpenAI 系统卡第 2.1.3.1、4.1.1 节与表 24，发布解读的持续模式段落",
+      "type": "系统卡与技术报告",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "institution_source": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "publication_date": "2026-12-11",
+      "added_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "原文",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        },
+        {
+          "kind": "blog",
+          "label": "发布与技术解读",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "id": "single-turn-readback-undespecified-code-generation",
+      "paper_id": "2612.17115",
+      "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation",
+      "institution": "William & Mary",
+      "first_author": "Md Zahidul Haque",
+      "category": "coding-agents",
+      "tags": [
+        "requirements-clarification",
+        "code-generation",
+        "human-in-the-loop"
+      ],
+      "summary": "让编码模型在一次澄清中复述草稿行为供用户纠正，并用竞赛隐藏测试评估效果。",
+      "caveat": "Python 小题、单一生成模型与模拟用户；部分版本同时改动编码规则和调用方式。",
+      "reading_scope": "arXiv v1 作者页、第 III 至 V 节、表 I–II 与作者复现仓库的材料范围",
+      "type": "arXiv 预印本 · ICSE 2027 Clarification Challenge 团队报告",
+      "canonical_url": "https://arxiv.org/abs/2612.17115",
+      "publication_date": "2026-12-11",
+      "institution_source": "https://arxiv.org/html/2612.17115v1",
+      "added_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "原文",
+          "url": "https://arxiv.org/abs/2612.17115"
+        },
+        {
+          "kind": "code",
+          "label": "竞赛提交、脚本与结果",
+          "url": "https://github.com/alvi75/infogain-icse27-replication"
+        }
+      ]
+    },
+    {
+      "id": "llm-retrieval-information-type-overdelivery",
+      "paper_id": "2612.15633",
+      "title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
+      "institution": "Tennessee Tech University",
+      "first_author": "Ryan Thornton",
+      "category": "agent-security",
+      "tags": [
+        "retrieval",
+        "authorization",
+        "data-minimization"
+      ],
+      "summary": "在文档进入模型上下文前核对其包含的信息类型，测量整份文档授权造成的超范围暴露。",
+      "caveat": "语料和权限均为合成案例；只测进入模型上下文的数据范围，未测生成内容中的泄露。",
+      "reading_scope": "arXiv v1 作者页、第 III 至 VI 节、表 II 至 V、局限与作者仓库材料",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.15633",
+      "publication_date": "2026-12-11",
+      "institution_source": "https://arxiv.org/html/2612.15633v1",
+      "added_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "原文",
+          "url": "https://arxiv.org/abs/2612.15633"
+        },
+        {
+          "kind": "code",
+          "label": "作者代码与合成实验",
+          "url": "https://github.com/Ryan-907/When-Correct-Access-Control-Over-Delivers"
         }
       ]
     }
