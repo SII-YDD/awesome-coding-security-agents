@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-162-6366f1?style=flat-square" alt="Papers and blogs: 162"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--14-14b8a6?style=flat-square" alt="Updated: 2026-12-14"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-165-6366f1?style=flat-square" alt="Papers and blogs: 165"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--15-14b8a6?style=flat-square" alt="Updated: 2026-12-15"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>44 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>50 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>52 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>40 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>41 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>13 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-14.md"><b>2026-12-14</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-15.md"><b>2026-12-15</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>William &amp; Mary</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17115">Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation</a></b><br><br>让编码模型在一次澄清中复述草稿行为供用户纠正，并用竞赛隐藏测试评估效果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17115">Paper</a><br><a href="https://github.com/alvi75/infogain-icse27-replication">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>OpenAI</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra System Card</a></b><br><br>用持续运行的编程评测和成对任务，测量代理继续解决问题与遵守停止边界的表现。</td><td align="center" valign="middle"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">Paper</a><br><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Blog</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Tennessee Tech University</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15633">When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval</a></b><br><br>在文档进入模型上下文前核对其包含的信息类型，测量整份文档授权造成的超范围暴露。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15633">Paper</a><br><a href="https://github.com/Ryan-907/When-Correct-Access-Control-Over-Delivers">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>RMIT</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17810">LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning</a></b><br><br>用模型建议初始化编译参数搜索，再用实际运行测量在完整参数空间逐步细化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17810">Paper</a><br><a href="https://github.com/HenryYe36/LISPA">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Roblox</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17494">Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review</a></b><br><br>用团队评审样例与独立模型核查代码，并按变更影响和可回滚性决定自动合并范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17494">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>University of Stuttgart</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.18640">Flag or Proceed – Investigating When AI Agents Reach Out to Humans</a></b><br><br>在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.18640">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -105,6 +105,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>Roblox</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17494" title="Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review">Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review</a></b><br><br>用团队评审样例与独立模型核查代码，并按变更影响和可回滚性决定自动合并范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17494">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>RMIT</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17810" title="LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning">LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning</a></b><br><br>用模型建议初始化编译参数搜索，再用实际运行测量在完整参数空间逐步细化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17810">Paper</a><br><a href="https://github.com/HenryYe36/LISPA">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>USI</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.16085" title="Rethinking Mutation Testing When the Natural Language Specification Is the Program">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></b><br><br>改动自然语言规格后重新生成代码，检查现有测试是否能发现各条需求发生的变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16085">Paper</a><br><a href="https://github.com/dbr7/spec-mutation-artifact-public">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>Eon</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14604" title="Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System">Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System</a></b><br><br>在生产持续集成流程中诊断端到端测试失败，并用合并后的多轮运行确认原故障是否复发。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14604">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-08</code><br><sub>Tongji University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.10809" title="When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations">When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations</a></b><br><br>对照协议约定与实际运行轨迹，检验代理框架转换工具响应时能否保留失败状态。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.10809">Paper</a><br><a href="https://github.com/chuzhitairan/failure-identity-preservation">Artifacts</a></td></tr>
@@ -192,6 +194,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>University of Stuttgart</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.18640" title="Flag or Proceed – Investigating When AI Agents Reach Out to Humans">Flag or Proceed – Investigating When AI Agents Reach Out to Humans</a></b><br><br>在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.18640">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>Tennessee Tech University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15633" title="When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval">When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval</a></b><br><br>在文档进入模型上下文前核对其包含的信息类型，测量整份文档授权造成的超范围暴露。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15633">Paper</a><br><a href="https://github.com/Ryan-907/When-Correct-Access-Control-Over-Delivers">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>UMass Amherst</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15715" title="What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security">What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security</a></b><br><br>记录网页元素的创建与修改来源，并用浏览器运行层的策略控制代理读取和操作。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15715">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>SKKU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15592" title="Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection">Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection</a></b><br><br>在工具执行点验证敏感参数，并通过预先授权的任务引用找回正确目标。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15592">Paper</a></td></tr>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "entries": [
     {
       "id": "reviewbench",
@@ -6129,6 +6129,106 @@
           "kind": "code",
           "label": "作者代码与合成实验",
           "url": "https://github.com/Ryan-907/When-Correct-Access-Control-Over-Delivers"
+        }
+      ]
+    },
+    {
+      "id": "roblox-scaling-engineering-judgment-ai-code-review",
+      "paper_id": "2612.17494",
+      "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+      "institution": "Roblox",
+      "first_author": "Kushan Mehta",
+      "category": "software-engineering",
+      "tags": [
+        "code-review",
+        "continuous-delivery",
+        "guardrails"
+      ],
+      "summary": "用团队评审样例与独立模型核查代码，并按变更影响和可回滚性决定自动合并范围。",
+      "caveat": "公司内部观察数据，接受率与后续未发现问题的比例均不是直接缺陷召回率。",
+      "reading_scope": "arXiv v1 第 2 至 7 节、图 1–5、指标、风险和部署边界，作者官网发布页",
+      "type": "arXiv 预印本 · 工业经验报告",
+      "code_access_status": "已核实作者官网发布页；未核实到独立公开实现和内部评测集。",
+      "publication_date": "2026-12-14",
+      "canonical_url": "https://arxiv.org/abs/2612.17494",
+      "institution_source": "https://arxiv.org/html/2612.17494v1",
+      "added_date": "2026-12-15",
+      "updated_date": "2026-12-15",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.17494"
+        }
+      ]
+    },
+    {
+      "id": "flag-or-proceed-agent-human-escalation",
+      "paper_id": "2612.18640",
+      "title": "Flag or Proceed – Investigating When AI Agents Reach Out to Humans",
+      "institution": "University of Stuttgart",
+      "first_author": "Kieron Kretschmar",
+      "category": "agent-security",
+      "tags": [
+        "human-escalation",
+        "agent-harness",
+        "agent-evaluation"
+      ],
+      "summary": "在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。",
+      "caveat": "研究使用模拟通信和编码环境，未模拟人工回复；不同模型的可观察推理范围不一致。",
+      "reading_scope": "arXiv v1 作者页、第 3 至 5 节，图 1–2、附录 C 和评审验证说明",
+      "type": "arXiv 预印本",
+      "code_access_status": "论文有情境和评分附录，未核实到作者独立实现入口。",
+      "publication_date": "2026-12-14",
+      "canonical_url": "https://arxiv.org/abs/2612.18640",
+      "institution_source": "https://arxiv.org/html/2612.18640v1",
+      "added_date": "2026-12-15",
+      "updated_date": "2026-12-15",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.18640"
+        }
+      ]
+    },
+    {
+      "id": "lispa-llm-soft-prior-compiler-autotuning",
+      "paper_id": "2612.17810",
+      "title": "LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning",
+      "institution": "RMIT",
+      "first_author": "Tingyu Ye",
+      "category": "software-engineering",
+      "tags": [
+        "compilers",
+        "bayesian-optimization",
+        "performance"
+      ],
+      "summary": "用模型建议初始化编译参数搜索，再用实际运行测量在完整参数空间逐步细化。",
+      "caveat": "主要为 x86 云实例上的基准程序，模型分析开销单独统计，生产负载与硬件需复测。",
+      "reading_scope": "arXiv v1 作者页、第 III 至 VI 节、表 II–VI，分析成本、有效性及作者实现说明",
+      "type": "arXiv 预印本 · 作者标注 ICSE 2027 已接收",
+      "publication_date": "2026-12-14",
+      "canonical_url": "https://arxiv.org/abs/2612.17810",
+      "institution_source": "https://arxiv.org/html/2612.17810v1",
+      "added_date": "2026-12-15",
+      "updated_date": "2026-12-15",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.17810"
+        },
+        {
+          "kind": "code",
+          "label": "作者实现与实验材料",
+          "url": "https://github.com/HenryYe36/LISPA"
         }
       ]
     }
