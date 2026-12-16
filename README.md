@@ -7,21 +7,21 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-165-6366f1?style=flat-square" alt="Papers and blogs: 165"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--15-14b8a6?style=flat-square" alt="Updated: 2026-12-15"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-169-6366f1?style=flat-square" alt="Papers and blogs: 169"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--16-14b8a6?style=flat-square" alt="Updated: 2026-12-16"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>44 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>52 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>46 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>53 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
     <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>41 entries</sub></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>13 entries</sub></td>
+    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>14 entries</sub></td>
   </tr>
 </table>
 
@@ -30,15 +30,16 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-15.md"><b>2026-12-15</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-16.md"><b>2026-12-16</b></a> &nbsp;·&nbsp; 4 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>RMIT</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17810">LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning</a></b><br><br>用模型建议初始化编译参数搜索，再用实际运行测量在完整参数空间逐步细化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17810">Paper</a><br><a href="https://github.com/HenryYe36/LISPA">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Roblox</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17494">Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review</a></b><br><br>用团队评审样例与独立模型核查代码，并按变更影响和可回滚性决定自动合并范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17494">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>University of Stuttgart</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.18640">Flag or Proceed – Investigating When AI Agents Reach Out to Humans</a></b><br><br>在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.18640">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Anthropic Institute</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/institute/scaling-agents">Evidence from scaling agents at Anthropic</a></b><br><br>比较不同规模的代理团队达到同一研发成绩所用的时间与输出量，并分析内部协作的变化。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/institute/scaling-agents">Blog</a></td></tr>
+    <tr><td align="center" valign="middle"><b>HKUST</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20526">SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering</a></b><br><br>用仓库级芯片设计任务和隔离评分环境，测量代理能否同时满足仿真、综合、时序与布局要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20526">Paper</a><br><a href="https://github.com/hkust-zhiyao/SiliconBench">Artifacts</a><br><a href="https://siliconbench.github.io/blog/siliconbench-v1/">Blog</a><br><a href="https://siliconbench.github.io/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>KAIST</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21578">Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL</a></b><br><br>把等待中的代理微虚拟机内存转移到共享 CXL 池，以提高沙箱密度并把下一条命令迁往空闲主机。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21578">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>SJTU</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20556">vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</a></b><br><br>把工具调用、取消与插件状态收归小型会话内核，并验证异步中断下的状态与权限约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20556">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +51,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>HKUST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20526" title="SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering">SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering</a></b><br><br>用仓库级芯片设计任务和隔离评分环境，测量代理能否同时满足仿真、综合、时序与布局要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20526">Paper</a><br><a href="https://github.com/hkust-zhiyao/SiliconBench">Artifacts</a><br><a href="https://siliconbench.github.io/blog/siliconbench-v1/">Blog</a><br><a href="https://siliconbench.github.io/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Anthropic Institute</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/institute/scaling-agents" title="Evidence from scaling agents at Anthropic">Evidence from scaling agents at Anthropic</a></b><br><br>比较不同规模的代理团队达到同一研发成绩所用的时间与输出量，并分析内部协作的变化。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/institute/scaling-agents">Blog</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>Stevens Institute of Technology</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17282" title="How AI Agents Refactor, and How We Perceive It">How AI Agents Refactor, and How We Perceive It</a></b><br><br>分析真实拉取请求中的重构操作、说明文字和评审活动，比较编码代理与人工提交的差异。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17282">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>William &amp; Mary</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17115" title="Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation">Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation</a></b><br><br>让编码模型在一次澄清中复述草稿行为供用户纠正，并用竞赛隐藏测试评估效果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17115">Paper</a><br><a href="https://github.com/alvi75/infogain-icse27-replication">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>NYU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17228" title="AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems">AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems</a></b><br><br>根据少量实测任务逐步挑选模型组合，估计多角色代理工作流的质量与成本前沿。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17228">Paper</a><br><a href="https://github.com/AgentOptimizer/agentopt">Code</a><br><a href="https://github.com/AgentOptimizer/agentopt-research">Artifacts</a><br><a href="https://agentoptimizer.github.io/agentopt/">Project</a></td></tr>
@@ -105,6 +108,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>KAIST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21578" title="Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL">Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL</a></b><br><br>把等待中的代理微虚拟机内存转移到共享 CXL 池，以提高沙箱密度并把下一条命令迁往空闲主机。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21578">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>Roblox</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17494" title="Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review">Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review</a></b><br><br>用团队评审样例与独立模型核查代码，并按变更影响和可回滚性决定自动合并范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17494">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>RMIT</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.17810" title="LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning">LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning</a></b><br><br>用模型建议初始化编译参数搜索，再用实际运行测量在完整参数空间逐步细化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17810">Paper</a><br><a href="https://github.com/HenryYe36/LISPA">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>USI</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.16085" title="Rethinking Mutation Testing When the Natural Language Specification Is the Program">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></b><br><br>改动自然语言规格后重新生成代码，检查现有测试是否能发现各条需求发生的变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16085">Paper</a><br><a href="https://github.com/dbr7/spec-mutation-artifact-public">Code</a></td></tr>
@@ -246,6 +250,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>SJTU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20556" title="vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture">vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</a></b><br><br>把工具调用、取消与插件状态收归小型会话内核，并验证异步中断下的状态与权限约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20556">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>UC Berkeley</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408" title="Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>OpenKedge Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03493" title="Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></b><br><br>用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03493">Paper</a><br><a href="https://github.com/openkedge/kedgespec">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-01</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.01482" title="SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task">SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</a></b><br><br>先将自然语言需求拆成结构化形式化计划，再生成 Lean 规格并用样例与证明反馈迭代。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.01482">Paper</a></td></tr>

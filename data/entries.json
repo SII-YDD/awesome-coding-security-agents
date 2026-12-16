@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "entries": [
     {
       "id": "reviewbench",
@@ -6231,6 +6231,153 @@
           "url": "https://github.com/HenryYe36/LISPA"
         }
       ]
+    },
+    {
+      "id": "anthropic-evidence-from-scaling-agents",
+      "title": "Evidence from scaling agents at Anthropic",
+      "first_author": "Zhengdong Wang",
+      "institution": "Anthropic Institute",
+      "institution_source": "https://www.anthropic.com/institute/scaling-agents",
+      "category": "coding-agents",
+      "tags": [
+        "multi-agent",
+        "scaling",
+        "research-engineering"
+      ],
+      "summary": "比较不同规模的代理团队达到同一研发成绩所用的时间与输出量，并分析内部协作的变化。",
+      "caveat": "内部观测不支持因果归因；扩展实验使用内部任务和特定模型，输出 token 不等于总算力或支出。",
+      "reading_scope": "官方报告第 01–04、06 节、图 9–12、图 16、脚注和署名，核对官方 PDF",
+      "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
+      "publication_kind": "blog",
+      "type": "官方技术报告",
+      "code_access_status": "未核实到控制实验的公开实现或任务数据",
+      "links": [
+        {
+          "kind": "blog",
+          "label": "官方原文",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "kind": "paper",
+          "label": "官方报告 PDF",
+          "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+        }
+      ],
+      "publication_date": "2026-12-15",
+      "evidence_status": "author-reported",
+      "added_date": "2026-12-16",
+      "updated_date": "2026-12-16"
+    },
+    {
+      "paper_id": "2612.20556",
+      "canonical_url": "https://arxiv.org/abs/2612.20556",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "vharness-verified-microkernel-agent-harness",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "first_author": "Hengbin Zhang",
+      "institution": "SJTU",
+      "institution_source": "https://arxiv.org/html/2612.20556v1",
+      "category": "formal-verification",
+      "tags": [
+        "agent-harness",
+        "formal-verification",
+        "async-safety"
+      ],
+      "summary": "把工具调用、取消与插件状态收归小型会话内核，并验证异步中断下的状态与权限约束。",
+      "caveat": "证明覆盖建模的异步安全性质且依赖宿主适配规则，历史覆盖率来自事后分类，端到端延迟依赖日志配置。",
+      "reading_scope": "arXiv v1 作者页、第 1–8 节中的故障分类、内核设计、证明边界、集成与评测，核对图 8–10",
+      "code_access_status": "作者表示将在论文发表时发布 vHarness 和 veriDSH 源码，本轮未核实到项目实现",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.20556"
+        }
+      ],
+      "publication_date": "2026-12-15",
+      "evidence_status": "author-reported",
+      "added_date": "2026-12-16",
+      "updated_date": "2026-12-16"
+    },
+    {
+      "paper_id": "2612.20526",
+      "canonical_url": "https://arxiv.org/abs/2612.20526",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "siliconbench-front-to-back-silicon-engineering",
+      "title": "SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+      "first_author": "Shang Liu",
+      "institution": "HKUST",
+      "institution_source": "https://arxiv.org/html/2612.20526v1",
+      "category": "coding-agents",
+      "tags": [
+        "benchmark",
+        "hardware-engineering",
+        "isolated-verification"
+      ],
+      "summary": "用仓库级芯片设计任务和隔离评分环境，测量代理能否同时满足仿真、综合、时序与布局要求。",
+      "caveat": "论文 v1 的六模型实验采用开源工具和有限工艺库；官网扩展榜单使用更多模型，结果须标注口径。",
+      "reading_scope": "arXiv v1 作者页、第 II–V 节、表 I、图 4–7，核对作者技术博客与公开任务仓库说明",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.20526"
+        },
+        {
+          "kind": "artifacts",
+          "label": "公开任务与评测配置",
+          "url": "https://github.com/hkust-zhiyao/SiliconBench"
+        },
+        {
+          "kind": "blog",
+          "label": "作者技术博客",
+          "url": "https://siliconbench.github.io/blog/siliconbench-v1/"
+        },
+        {
+          "kind": "project",
+          "label": "项目主页",
+          "url": "https://siliconbench.github.io/"
+        }
+      ],
+      "publication_date": "2026-12-15",
+      "evidence_status": "author-reported",
+      "added_date": "2026-12-16",
+      "updated_date": "2026-12-16"
+    },
+    {
+      "paper_id": "2612.21578",
+      "canonical_url": "https://arxiv.org/abs/2612.21578",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "mooring-cxl-agent-sandbox-pooling",
+      "title": "Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL",
+      "first_author": "Igjae Kim",
+      "institution": "KAIST",
+      "institution_source": "https://arxiv.org/html/2612.21578v1",
+      "category": "software-engineering",
+      "tags": [
+        "sandboxing",
+        "systems",
+        "memory-tiering",
+        "cxl"
+      ],
+      "summary": "把等待中的代理微虚拟机内存转移到共享 CXL 池，以提高沙箱密度并把下一条命令迁往空闲主机。",
+      "caveat": "实验为双机共享设备上的命令轨迹回放，命令耗时不含会话启动排队，尚需更大规模与尾延迟验证。",
+      "reading_scope": "arXiv v1 作者页、第 III–VI 节、表 I、图 7 与 12–16，核对实验时间口径与代码入口",
+      "code_access_status": "未核实到作者公开实现",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.21578"
+        }
+      ],
+      "publication_date": "2026-12-15",
+      "evidence_status": "author-reported",
+      "added_date": "2026-12-16",
+      "updated_date": "2026-12-16"
     }
   ]
 }
