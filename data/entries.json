@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "entries": [
     {
       "id": "reviewbench",
@@ -6378,6 +6378,156 @@
       "evidence_status": "author-reported",
       "added_date": "2026-12-16",
       "updated_date": "2026-12-16"
+    },
+    {
+      "id": "swe-sweep-gui-long-horizon-testing",
+      "paper_id": "2612.23840",
+      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "institution": "THU",
+      "first_author": "Xiangyang Wang",
+      "category": "software-engineering",
+      "tags": [
+        "software-testing",
+        "gui",
+        "benchmark",
+        "coding-agents"
+      ],
+      "summary": "在固定版本的桌面软件中让代理自行设计测试，再按已复现缺陷评估其发现与报告能力。",
+      "caveat": "主指标是已知缺陷召回率，未匹配报告不计分，不能由此估计未知缺陷发现率或报告准确率。",
+      "reading_scope": "arXiv v1 第 2–3 节、表 2–4 与附录 C，核对作者页的署名和代码、数据说明",
+      "type": "arXiv 预印本",
+      "publication_date": "2026-12-16",
+      "canonical_url": "https://arxiv.org/abs/2612.23840",
+      "institution_source": "https://lab.einsia.ai/SWE-sweep-GUI/",
+      "added_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.23840"
+        },
+        {
+          "kind": "code",
+          "label": "作者评测代码和任务配置",
+          "url": "https://github.com/Einsia/SWE-sweep-GUI"
+        },
+        {
+          "kind": "artifacts",
+          "label": "软件与手册等评测资产",
+          "url": "https://huggingface.co/datasets/Einsia/SWE-sweep-GUI"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目页",
+          "url": "https://lab.einsia.ai/SWE-sweep-GUI/"
+        }
+      ]
+    },
+    {
+      "id": "swe-sessionsift-developer-session-benchmark",
+      "paper_id": "2612.20146",
+      "title": "SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks",
+      "institution": "Microsoft Research",
+      "first_author": "Haomin Qi",
+      "category": "coding-agents",
+      "tags": [
+        "benchmark",
+        "interactive-evaluation",
+        "diagnosis",
+        "requirements"
+      ],
+      "summary": "把真实开发对话转换为带分轮信息发布和证据验收的分析与代码修改评测任务。",
+      "caveat": "微软内部案例不公开；多轮评测采用脚本化用户策略，同源对照只包含可一次给齐要求的任务。",
+      "reading_scope": "arXiv v1 第 2–5 节、表 2–3、图 5–6、结论及作者仓库的发布范围",
+      "type": "arXiv 预印本 · 作者标注 ICSE 2027 已接收",
+      "publication_date": "2026-12-15",
+      "canonical_url": "https://arxiv.org/abs/2612.20146",
+      "institution_source": "https://arxiv.org/html/2612.20146v1",
+      "added_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.20146"
+        },
+        {
+          "kind": "code",
+          "label": "作者构建与评测工具",
+          "url": "https://github.com/HarminChee/SWE-SessionSift"
+        }
+      ]
+    },
+    {
+      "id": "human-approvals-llm-guardrail-production-logs",
+      "paper_id": "2612.21585",
+      "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
+      "institution": "Waseda University",
+      "first_author": "Ryoto Miyamoto",
+      "category": "agent-security",
+      "tags": [
+        "human-approval",
+        "tool-policy",
+        "guardrails",
+        "production-logs"
+      ],
+      "summary": "用生产工具审批日志回放模型放行决策，量化人工审批减少量与漏放历史拒绝请求的权衡。",
+      "caveat": "仅覆盖一家机构，人工历史决定是对照标签而非实际安全结果，部分批准按整单执行计数。",
+      "reading_scope": "arXiv v1 平台与数据、实验设置、图 1 和 3、表 1–2、局限与结论",
+      "type": "arXiv 预印本 · 作者标注 AAAI-27 Human-AI Collaboration Workshop 已接收",
+      "code_access_status": "未核实到原始生产日志或评测实现的公开入口",
+      "publication_date": "2026-12-15",
+      "canonical_url": "https://arxiv.org/abs/2612.21585",
+      "institution_source": "https://arxiv.org/pdf/2612.21585",
+      "added_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.21585"
+        }
+      ]
+    },
+    {
+      "id": "waops-whatsapp-production-operations-agent",
+      "paper_id": "2612.21445",
+      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "institution": "Meta",
+      "first_author": "Aravindan Ilango",
+      "category": "software-engineering",
+      "tags": [
+        "on-call",
+        "production-operations",
+        "root-cause-analysis",
+        "agent-skills"
+      ],
+      "summary": "将版本化运维技能和平台权限接入 WhatsApp 值班流程，自动调查告警并辅助工程师核查根因。",
+      "caveat": "准确率来自可建立较可信参考答案的子集；恢复时间比较为观测关联，组件与安全效果未单独验证。",
+      "reading_scope": "arXiv v1 作者页、第 III–VI 节中的平台约束、告警评估与有效性限制，核对图 3 和表 IV",
+      "type": "arXiv 预印本 · 作者标注 ICSE 2027 SEIP 已接收",
+      "code_access_status": "未核实到 WaOps 实现或内部告警数据的公开入口",
+      "publication_date": "2026-12-15",
+      "canonical_url": "https://arxiv.org/abs/2612.21445",
+      "institution_source": "https://arxiv.org/html/2612.21445v1",
+      "added_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.21445"
+        }
+      ]
     }
   ]
 }
