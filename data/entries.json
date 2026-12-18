@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "entries": [
     {
       "id": "reviewbench",
@@ -6526,6 +6526,113 @@
           "kind": "paper",
           "label": "arXiv 论文",
           "url": "https://arxiv.org/abs/2612.21445"
+        }
+      ]
+    },
+    {
+      "paper_id": "2612.25624",
+      "id": "spaghetticodebench-repository-maintainability",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "institution": "PKU",
+      "first_author": "Qiliang Liang",
+      "institution_source": "https://arxiv.org/html/2612.25624v1",
+      "category": "software-engineering",
+      "tags": [
+        "maintainability",
+        "repository-generation",
+        "handoff",
+        "benchmark"
+      ],
+      "summary": "让独立代理接手从零生成的仓库，用隐藏维护任务的通过率与成本衡量可维护性。",
+      "caveat": "样本以依赖标准库的小型 Python 项目为主，维护成本比仅比较两侧均成功的试验。",
+      "reading_scope": "arXiv v1 作者页、第 3–4 节、表 2–3、局限与附录的失败口径，核验作者仓库含运行脚本与任务",
+      "publication_date": "2026-12-17",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.25624",
+      "added_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.25624"
+        },
+        {
+          "kind": "code",
+          "label": "作者代码与任务材料",
+          "url": "https://github.com/COOLPKU/SpaghettiCodeBench"
+        }
+      ]
+    },
+    {
+      "paper_id": "2612.26833",
+      "id": "when-skill-libraries-help-coding-agents",
+      "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+      "institution": "Huawei Canada",
+      "first_author": "Kishanthan Thangarajah",
+      "institution_source": "https://arxiv.org/html/2612.26833v1",
+      "category": "coding-agents",
+      "tags": [
+        "agent-skills",
+        "evaluation",
+        "verification",
+        "harness"
+      ],
+      "summary": "通过轨迹诊断技能选用、流程遵循和验收覆盖，测试定向修改技能库对编码成功率的影响。",
+      "caveat": "部分运行缺失评分，每任务每设置仅运行一次，一套运行框架未公开身份，覆盖指标为近似。",
+      "reading_scope": "arXiv v1 作者页、第 III–VII 节、图 3–7、有效性限制，核对作者 Zenodo 压缩档案和 README 条目",
+      "publication_date": "2026-12-17",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.26833",
+      "added_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.26833"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者诊断工具与实验档案",
+          "url": "https://doi.org/10.5281/zenodo.23603765"
+        }
+      ]
+    },
+    {
+      "paper_id": "2612.25579",
+      "id": "safeserve-introspective-agent-serving",
+      "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+      "institution": "UMD",
+      "first_author": "Yibo Zhao",
+      "institution_source": "https://arxiv.org/html/2612.25579v1",
+      "category": "agent-security",
+      "tags": [
+        "prompt-injection-defense",
+        "serving",
+        "activation-probes",
+        "tool-authorization"
+      ],
+      "summary": "用推理期内部信号筛选需要复核的外部内容，在工具执行前核验用户授权并支持安全回退。",
+      "caveat": "仅评估两种模型；分类器需按模型校准，方法依赖白盒推理引擎，不覆盖工具沙箱或引擎失陷。",
+      "reading_scope": "arXiv v1 作者页、威胁模型、推理时防护和评测、第 7 节表 4、图 6、附录 A–B 与局限",
+      "code_access_status": "论文给出实现仓库地址，本轮访问返回 404，公开实现未获核实",
+      "publication_date": "2026-12-17",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.25579",
+      "added_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "publication_kind": "paper",
+      "evidence_status": "author-reported",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.25579"
         }
       ]
     }

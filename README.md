@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-173-6366f1?style=flat-square" alt="Papers and blogs: 173"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--17-14b8a6?style=flat-square" alt="Updated: 2026-12-17"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-176-6366f1?style=flat-square" alt="Papers and blogs: 176"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--18-14b8a6?style=flat-square" alt="Updated: 2026-12-18"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>47 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>55 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>48 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>56 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>42 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>43 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>14 entries</sub></td>
@@ -30,16 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-17.md"><b>2026-12-17</b></a> &nbsp;·&nbsp; 4 新增
+  <a href="updates/2026-12-18.md"><b>2026-12-18</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Microsoft Research</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20146">SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks</a></b><br><br>把真实开发对话转换为带分轮信息发布和证据验收的分析与代码修改评测任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20146">Paper</a><br><a href="https://github.com/HarminChee/SWE-SessionSift">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Meta</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21445">Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp</a></b><br><br>将版本化运维技能和平台权限接入 WhatsApp 值班流程，自动调查告警并辅助工程师核查根因。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21445">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>THU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.23840">SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</a></b><br><br>在固定版本的桌面软件中让代理自行设计测试，再按已复现缺陷评估其发现与报告能力。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.23840">Paper</a><br><a href="https://github.com/Einsia/SWE-sweep-GUI">Code</a><br><a href="https://huggingface.co/datasets/Einsia/SWE-sweep-GUI">Artifacts</a><br><a href="https://lab.einsia.ai/SWE-sweep-GUI/">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Waseda University</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21585">How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs</a></b><br><br>用生产工具审批日志回放模型放行决策，量化人工审批减少量与漏放历史拒绝请求的权衡。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21585">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Huawei Canada</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.26833">When Skill Libraries Help Coding Agents: Lessons for Practice</a></b><br><br>通过轨迹诊断技能选用、流程遵循和验收覆盖，测试定向修改技能库对编码成功率的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.26833">Paper</a><br><a href="https://doi.org/10.5281/zenodo.23603765">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>PKU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25624">Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</a></b><br><br>让独立代理接手从零生成的仓库，用隐藏维护任务的通过率与成本衡量可维护性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25624">Paper</a><br><a href="https://github.com/COOLPKU/SpaghettiCodeBench">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>UMD</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25579">SafeServe: Securing LLM Agents via Introspective Serving</a></b><br><br>用推理期内部信号筛选需要复核的外部内容，在工具执行前核验用户授权并支持安全回退。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25579">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -51,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>Huawei Canada</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.26833" title="When Skill Libraries Help Coding Agents: Lessons for Practice">When Skill Libraries Help Coding Agents: Lessons for Practice</a></b><br><br>通过轨迹诊断技能选用、流程遵循和验收覆盖，测试定向修改技能库对编码成功率的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.26833">Paper</a><br><a href="https://doi.org/10.5281/zenodo.23603765">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>HKUST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20526" title="SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering">SiliconBench-v1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering</a></b><br><br>用仓库级芯片设计任务和隔离评分环境，测量代理能否同时满足仿真、综合、时序与布局要求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20526">Paper</a><br><a href="https://github.com/hkust-zhiyao/SiliconBench">Artifacts</a><br><a href="https://siliconbench.github.io/blog/siliconbench-v1/">Blog</a><br><a href="https://siliconbench.github.io/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Microsoft Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20146" title="SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks">SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks</a></b><br><br>把真实开发对话转换为带分轮信息发布和证据验收的分析与代码修改评测任务。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20146">Paper</a><br><a href="https://github.com/HarminChee/SWE-SessionSift">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Anthropic Institute</sub></td><td align="center" valign="middle"><b><a href="https://www.anthropic.com/institute/scaling-agents" title="Evidence from scaling agents at Anthropic">Evidence from scaling agents at Anthropic</a></b><br><br>比较不同规模的代理团队达到同一研发成绩所用的时间与输出量，并分析内部协作的变化。</td><td align="center" valign="middle"><a href="https://www.anthropic.com/institute/scaling-agents">Blog</a></td></tr>
@@ -109,6 +109,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>PKU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25624" title="Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion">Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</a></b><br><br>让独立代理接手从零生成的仓库，用隐藏维护任务的通过率与成本衡量可维护性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25624">Paper</a><br><a href="https://github.com/COOLPKU/SpaghettiCodeBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-16</code><br><sub>THU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.23840" title="SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents">SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</a></b><br><br>在固定版本的桌面软件中让代理自行设计测试，再按已复现缺陷评估其发现与报告能力。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.23840">Paper</a><br><a href="https://github.com/Einsia/SWE-sweep-GUI">Code</a><br><a href="https://huggingface.co/datasets/Einsia/SWE-sweep-GUI">Artifacts</a><br><a href="https://lab.einsia.ai/SWE-sweep-GUI/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>KAIST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21578" title="Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL">Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL</a></b><br><br>把等待中的代理微虚拟机内存转移到共享 CXL 池，以提高沙箱密度并把下一条命令迁往空闲主机。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21578">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Meta</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21445" title="Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp">Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp</a></b><br><br>将版本化运维技能和平台权限接入 WhatsApp 值班流程，自动调查告警并辅助工程师核查根因。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21445">Paper</a></td></tr>
@@ -201,6 +202,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>UMD</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25579" title="SafeServe: Securing LLM Agents via Introspective Serving">SafeServe: Securing LLM Agents via Introspective Serving</a></b><br><br>用推理期内部信号筛选需要复核的外部内容，在工具执行前核验用户授权并支持安全回退。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25579">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Waseda University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21585" title="How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs">How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs</a></b><br><br>用生产工具审批日志回放模型放行决策，量化人工审批减少量与漏放历史拒绝请求的权衡。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21585">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>University of Stuttgart</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.18640" title="Flag or Proceed – Investigating When AI Agents Reach Out to Humans">Flag or Proceed – Investigating When AI Agents Reach Out to Humans</a></b><br><br>在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.18640">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-11</code><br><sub>Tennessee Tech University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.15633" title="When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval">When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval</a></b><br><br>在文档进入模型上下文前核对其包含的信息类型，测量整份文档授权造成的超范围暴露。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15633">Paper</a><br><a href="https://github.com/Ryan-907/When-Correct-Access-Control-Over-Delivers">Code</a></td></tr>
