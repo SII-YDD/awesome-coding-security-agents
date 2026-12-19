@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "entries": [
     {
       "id": "reviewbench",
@@ -6635,6 +6635,140 @@
           "url": "https://arxiv.org/abs/2612.25579"
         }
       ]
+    },
+    {
+      "id": "openai-human-oversight-agent-mediated-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "institution": "OpenAI",
+      "institution_source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "category": "agent-security",
+      "tags": [
+        "human-oversight",
+        "decision-audit",
+        "research-agents",
+        "codex"
+      ],
+      "summary": "用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。",
+      "caveat": "单机构内部研究，决策频率来自模型分类；事后理解测验与现场审核效果衡量不同。",
+      "reading_scope": "OpenAI 原文，决策日志分析、理解测验、访谈、局限及数据取样脚注",
+      "canonical_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "publication_kind": "blog",
+      "type": "官方研究报告",
+      "code_access_status": "本轮未核实到测验原始数据或分类实现的公开入口",
+      "links": [
+        {
+          "kind": "blog",
+          "label": "OpenAI 研究原文",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.29384",
+      "canonical_url": "https://arxiv.org/abs/2612.29384",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "self-induced-livelock-agent-harnesses",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "first_author": "Xin Xu",
+      "institution": "CMU",
+      "institution_source": "https://arxiv.org/html/2612.29384v1",
+      "category": "software-engineering",
+      "tags": [
+        "agent-harness",
+        "context-compaction",
+        "liveness",
+        "progress-monitoring"
+      ],
+      "summary": "用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。",
+      "caveat": "框架和任务设置为定向选取，真实模型试验限制在特定配置，进展监测依赖可观察动作。",
+      "reading_scope": "arXiv v1 作者页、问题样本方法、第 4–7 节机制与对照、表 3、数据可用性",
+      "code_access_status": "作者表示在准备公开复现包，本轮未核实到公开入口",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.29384"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.29124",
+      "canonical_url": "https://arxiv.org/abs/2612.29124",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本 · 作者标注 ICLR 2027 已接收",
+      "id": "swelsp-symbol-indexed-navigation-coding-agents",
+      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+      "first_author": "Gwihwan Go",
+      "institution": "THU",
+      "institution_source": "https://arxiv.org/html/2612.29124v1",
+      "category": "coding-agents",
+      "tags": [
+        "language-server-protocol",
+        "repository-navigation",
+        "context-efficiency",
+        "cost"
+      ],
+      "summary": "在代理原有的终端搜索结果中加入代码符号索引，让它直接获取完整定义与引用。",
+      "caveat": "费用为 API 估算，问答使用模型评分；缺失依赖或项目配置不全会降低符号解析质量。",
+      "reading_scope": "arXiv v1 作者页、第 3–5 节、表 1–2 和局限，核对 arXiv 接收备注及作者公开代码目录",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.29124"
+        },
+        {
+          "kind": "code",
+          "label": "作者实现与评测配置",
+          "url": "https://github.com/THU-WingTecher/swelsp"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.28759",
+      "canonical_url": "https://arxiv.org/abs/2612.28759",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "controlled-single-multi-agent-comparison",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "first_author": "Max Ruiz Luyten",
+      "institution": "University of Cambridge",
+      "institution_source": "https://arxiv.org/html/2612.28759v1",
+      "category": "coding-agents",
+      "tags": [
+        "multi-agent",
+        "budget-matching",
+        "cost",
+        "software-repair"
+      ],
+      "summary": "在相同基座模型和预算上比较优化后的单代理与多代理系统，衡量分工带来的性能和成本变化。",
+      "caveat": "对照结论依赖选定模型和工作负载；开发调优、并行使用与部署成本不能由单次 API 支出替代。",
+      "reading_scope": "arXiv v1 作者页、实验设置、软件工程对照、第 5.1 节与附录 F.1 表 18",
+      "code_access_status": "本轮未核实到论文实验的公开实现",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.28759"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "evidence_status": "author-reported"
     }
   ]
 }
