@@ -107,7 +107,7 @@ def daily_additions(data):
         return lines
     lines += [
         '<table align="center" width="100%">',
-        '  <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>',
+        '  <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>',
         '  <tbody>',
     ]
     for item in added:
@@ -153,7 +153,7 @@ def render(data):
     for index, (slug, name) in enumerate(categories, 1):
         lines += ["", f'<a id="{slug}"></a>', "", f'<h2 align="center">{index:02d} · {name}</h2>', "",
                   '<table align="center" width="100%">',
-                  '  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>',
+                  '  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>',
                   '  <tbody>']
         for item in entries:
             if item["category"] != slug:

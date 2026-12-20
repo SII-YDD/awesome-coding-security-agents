@@ -7,21 +7,21 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-180-6366f1?style=flat-square" alt="Papers and blogs: 180"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--19-14b8a6?style=flat-square" alt="Updated: 2026-12-19"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-183-6366f1?style=flat-square" alt="Papers and blogs: 183"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--20-14b8a6?style=flat-square" alt="Updated: 2026-12-20"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>50 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>57 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>58 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>44 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>45 entries</sub></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>14 entries</sub></td>
+    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>15 entries</sub></td>
   </tr>
 </table>
 
@@ -30,16 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-19.md"><b>2026-12-19</b></a> &nbsp;·&nbsp; 4 新增
+  <a href="updates/2026-12-20.md"><b>2026-12-20</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Org · Topic</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>THU</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29124">SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents</a></b><br><br>在代理原有的终端搜索结果中加入代码符号索引，让它直接获取完整定义与引用。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29124">Paper</a><br><a href="https://github.com/THU-WingTecher/swelsp">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>University of Cambridge</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28759">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a></b><br><br>在相同基座模型和预算上比较优化后的单代理与多代理系统，衡量分工带来的性能和成本变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28759">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>CMU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29384">Self-Induced Livelock in LLM Agent Harnesses</a></b><br><br>用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29384">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>OpenAI</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/human-oversight-of-ai-research/">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></b><br><br>用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。</td><td align="center" valign="middle"><a href="https://openai.com/index/human-oversight-of-ai-research/">Blog</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Xi’an Jiaotong University</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29253">Generative Verification of Evolving Code States for Early Feedback and RL Rewards</a></b><br><br>用执行结果与成功修复训练模型，为中间代码生成通过判定、理由及优先排查的行区间。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29253">Paper</a><br><a href="https://github.com/mazihan880/CodeVerifier">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Caltech</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.27678">Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs</a></b><br><br>回放脱敏邮件日志并测试授权回执，比较从用户请求独立解析的收件人与工具实际记录的目的地。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.27678">Paper</a><br><a href="https://github.com/jsz-05/agent-recipient-audit">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>University of Dhaka</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29125">CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</a></b><br><br>让代理为 Rust CUDA 内核同时生成代码与形式证明，并用编译产物扫描和 GPU 差分测试核对结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29125">Paper</a><br><a href="https://github.com/meunaught/CuVerFlo">Code</a></td></tr>
   </tbody>
 </table>
 
@@ -49,7 +48,7 @@
 <h2 align="center">01 · Coding Agents</h2>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Cambridge</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28759" title="What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a></b><br><br>在相同基座模型和预算上比较优化后的单代理与多代理系统，衡量分工带来的性能和成本变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28759">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>THU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29124" title="SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents">SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents</a></b><br><br>在代理原有的终端搜索结果中加入代码符号索引，让它直接获取完整定义与引用。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29124">Paper</a><br><a href="https://github.com/THU-WingTecher/swelsp">Code</a></td></tr>
@@ -110,9 +109,10 @@
 <h2 align="center">02 · AI Software Engineering</h2>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>CMU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29384" title="Self-Induced Livelock in LLM Agent Harnesses">Self-Induced Livelock in LLM Agent Harnesses</a></b><br><br>用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29384">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29253" title="Generative Verification of Evolving Code States for Early Feedback and RL Rewards">Generative Verification of Evolving Code States for Early Feedback and RL Rewards</a></b><br><br>用执行结果与成功修复训练模型，为中间代码生成通过判定、理由及优先排查的行区间。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29253">Paper</a><br><a href="https://github.com/mazihan880/CodeVerifier">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>PKU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25624" title="Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion">Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</a></b><br><br>让独立代理接手从零生成的仓库，用隐藏维护任务的通过率与成本衡量可维护性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25624">Paper</a><br><a href="https://github.com/COOLPKU/SpaghettiCodeBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-16</code><br><sub>THU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.23840" title="SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents">SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</a></b><br><br>在固定版本的桌面软件中让代理自行设计测试，再按已复现缺陷评估其发现与报告能力。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.23840">Paper</a><br><a href="https://github.com/Einsia/SWE-sweep-GUI">Code</a><br><a href="https://huggingface.co/datasets/Einsia/SWE-sweep-GUI">Artifacts</a><br><a href="https://lab.einsia.ai/SWE-sweep-GUI/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>KAIST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21578" title="Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL">Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL</a></b><br><br>把等待中的代理微虚拟机内存转移到共享 CXL 池，以提高沙箱密度并把下一条命令迁往空闲主机。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21578">Paper</a></td></tr>
@@ -178,7 +178,7 @@
 <h2 align="center">03 · Vulnerability Discovery</h2>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-11-04</code><br><sub>OpenAI</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/" title="A thousand fewer paths to root">A thousand fewer paths to root</a></b><br><br>将内核审计、动态复现、影响验证和补丁生成串成流水线，由研究员审核后向维护者提交。</td><td align="center" valign="middle"><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">Blog</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-10-29</code><br><sub>University of Sydney</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2610.39899" title="ExploreRepair: Evidence-Specialized Agents for Vulnerability Repair under Information Constraints">ExploreRepair: Evidence-Specialized Agents for Vulnerability Repair under Information Constraints</a></b><br><br>在缺少漏洞分类和复现测试时，分别探索代码结构、行为意图与可执行证据，再分层整合诊断和补丁。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2610.39899">Paper</a></td></tr>
@@ -204,9 +204,10 @@
 <h2 align="center">04 · Agent Security</h2>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>OpenAI</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/human-oversight-of-ai-research/" title="Staying in the loop: Measuring human oversight of agent-mediated AI research">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></b><br><br>用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。</td><td align="center" valign="middle"><a href="https://openai.com/index/human-oversight-of-ai-research/">Blog</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>Caltech</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.27678" title="Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs">Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs</a></b><br><br>回放脱敏邮件日志并测试授权回执，比较从用户请求独立解析的收件人与工具实际记录的目的地。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.27678">Paper</a><br><a href="https://github.com/jsz-05/agent-recipient-audit">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>UMD</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25579" title="SafeServe: Securing LLM Agents via Introspective Serving">SafeServe: Securing LLM Agents via Introspective Serving</a></b><br><br>用推理期内部信号筛选需要复核的外部内容，在工具执行前核验用户授权并支持安全回退。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25579">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>Waseda University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.21585" title="How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs">How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs</a></b><br><br>用生产工具审批日志回放模型放行决策，量化人工审批减少量与漏放历史拒绝请求的权衡。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.21585">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-14</code><br><sub>University of Stuttgart</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.18640" title="Flag or Proceed – Investigating When AI Agents Reach Out to Humans">Flag or Proceed – Investigating When AI Agents Reach Out to Humans</a></b><br><br>在两种模拟编码环境中比较告警渠道，测量代理发现授权或任务问题后的升级行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.18640">Paper</a></td></tr>
@@ -259,8 +260,9 @@
 <h2 align="center">05 · Formal Verification</h2>
 
 <table align="center" width="100%">
-  <thead><tr><th width="17%" align="center">Date · Org</th><th width="68%" align="center">Research</th><th width="15%" align="center">Resources</th></tr></thead>
+  <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Dhaka</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29125" title="CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels">CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</a></b><br><br>让代理为 Rust CUDA 内核同时生成代码与形式证明，并用编译产物扫描和 GPU 差分测试核对结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29125">Paper</a><br><a href="https://github.com/meunaught/CuVerFlo">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>SJTU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20556" title="vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture">vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</a></b><br><br>把工具调用、取消与插件状态收归小型会话内核，并验证异步中断下的状态与权限约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20556">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>UC Berkeley</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408" title="Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-02</code><br><sub>OpenKedge Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.03493" title="Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></b><br><br>用一份声明式契约描述智能体约束、授权、偏好与事后义务，并核验跨组件执行。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.03493">Paper</a><br><a href="https://github.com/openkedge/kedgespec">Code</a></td></tr>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "entries": [
     {
       "id": "reviewbench",
@@ -6768,6 +6768,122 @@
       "publication_date": "2026-12-18",
       "added_date": "2026-12-19",
       "updated_date": "2026-12-19",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.29125",
+      "canonical_url": "https://arxiv.org/abs/2612.29125",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "cuverflo",
+      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+      "first_author": "Mahadi Hasan",
+      "institution": "University of Dhaka",
+      "institution_source": "https://arxiv.org/html/2612.29125v1",
+      "category": "formal-verification",
+      "tags": [
+        "CUDA",
+        "Rust",
+        "Verus",
+        "floating-point",
+        "coding-agents"
+      ],
+      "summary": "让代理为 Rust CUDA 内核同时生成代码与形式证明，并用编译产物扫描和 GPU 差分测试核对结果。",
+      "caveat": "30 个 KernelBench Level 1 任务仅覆盖所建模行为，保证依赖可信浮点公理、启动规则与编译执行边界。",
+      "reading_scope": "arXiv v1 作者页、浮点和启动模型、验证流水线、30 题比较、局限与作者仓库说明",
+      "code_access_status": "已核实公开验证框架、模型与基准",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.29125"
+        },
+        {
+          "kind": "code",
+          "label": "作者代码与基准",
+          "url": "https://github.com/meunaught/CuVerFlo"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.29253",
+      "canonical_url": "https://arxiv.org/abs/2612.29253",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "generative-verification-evolving-code-states",
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "first_author": "Zihan Ma",
+      "institution": "Xi’an Jiaotong University",
+      "institution_source": "https://arxiv.org/html/2612.29253v1",
+      "category": "software-engineering",
+      "tags": [
+        "code-verification",
+        "reward-models",
+        "fault-localization",
+        "reinforcement-learning"
+      ],
+      "summary": "用执行结果与成功修复训练模型，为中间代码生成通过判定、理由及优先排查的行区间。",
+      "caveat": "模型输出为估计，单一历史修复对其他有效修复覆盖有限，额外测试的等效结果受评测抽样和任务分布影响。",
+      "reading_scope": "arXiv v1 作者页、数据与训练、留出集对照、执行预算、相关附录与作者仓库说明",
+      "code_access_status": "已核实作者公开训练实现",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.29253"
+        },
+        {
+          "kind": "code",
+          "label": "作者训练代码",
+          "url": "https://github.com/mazihan880/CodeVerifier"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.27678",
+      "canonical_url": "https://arxiv.org/abs/2612.27678",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "recipient-auditing-redacted-agent-logs",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+      "first_author": "Jeffrey Zhou",
+      "institution": "Caltech",
+      "institution_source": "https://arxiv.org/html/2612.27678v1",
+      "category": "agent-security",
+      "tags": [
+        "audit-logs",
+        "authorization",
+        "privacy",
+        "tool-safety",
+        "email"
+      ],
+      "summary": "回放脱敏邮件日志并测试授权回执，比较从用户请求独立解析的收件人与工具实际记录的目的地。",
+      "caveat": "覆盖率来自 WorkBench 回放等受控环境；回执需要可信的目录、授权解析与后端记录，歧义与连接丢失可留下未知状态。",
+      "reading_scope": "arXiv v1 作者署名、WorkBench 匹配实验、授权回执、AppWorld 补充、本地 SMTP 实验与作者仓库说明",
+      "code_access_status": "已核实公开回放代码、保存结果与模拟实验材料",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.27678"
+        },
+        {
+          "kind": "code",
+          "label": "作者复现代码与数据",
+          "url": "https://github.com/jsz-05/agent-recipient-audit"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
       "evidence_status": "author-reported"
     }
   ]
