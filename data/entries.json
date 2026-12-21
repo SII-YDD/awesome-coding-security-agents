@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "entries": [
     {
       "id": "reviewbench",
@@ -6884,6 +6884,118 @@
       "publication_date": "2026-12-18",
       "added_date": "2026-12-20",
       "updated_date": "2026-12-20",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.28460",
+      "canonical_url": "https://arxiv.org/abs/2612.28460",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "copilot-cloud-agent-delegation-cost",
+      "title": "\"Fix This, Please\": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent",
+      "first_author": "Yagut Shakizada",
+      "institution": "NAIST",
+      "institution_source": "https://arxiv.org/html/2612.28460v1",
+      "category": "coding-agents",
+      "tags": [
+        "copilot",
+        "pull-requests",
+        "developer-feedback",
+        "cost",
+        "empirical-study"
+      ],
+      "summary": "追踪 Copilot 云端委派任务的初次请求、开发者修订和合并结果，并分解不同会话的推理开销。",
+      "caveat": "单一平台的公开仓库观察数据，合并率限已有终态的 PR，输出 token 仅覆盖部分任务，无法估计人工评审时间。",
+      "reading_scope": "arXiv v1 作者页、数据筛选、标注与实验方法、修订结果、有效性讨论及 AgentLogs 原始项目",
+      "code_access_status": "作者匿名复现包本轮返回 403，已核实研究所用的 AgentLogs 原始数据项目",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.28460"
+        },
+        {
+          "kind": "artifacts",
+          "label": "原始 AgentLogs 数据项目",
+          "url": "https://github.com/risenlab/agentlogs"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-21",
+      "updated_date": "2026-12-21",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.28644",
+      "canonical_url": "https://arxiv.org/abs/2612.28644",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "metagrail",
+      "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+      "first_author": "Weidi Luo",
+      "institution": "University of Georgia",
+      "institution_source": "https://arxiv.org/html/2612.28644v1",
+      "category": "agent-security",
+      "tags": [
+        "runtime-guardrails",
+        "evidence-reuse",
+        "authorization",
+        "tool-safety",
+        "benchmark"
+      ],
+      "summary": "为代理工具调用建立可更新的安全条件与证据依赖，在执行前复用有效证据并补查缺失信息。",
+      "caveat": "结果基于 AgentDojo、AgentDyn 与 DTAP 受控环境；授权歧义和证据不可信仍会影响判定，前台延迟口径不含后台维护。",
+      "reading_scope": "arXiv v1 作者页、前后台机制、数据与对照设置、分基准结果、表 III、局限",
+      "code_access_status": "本轮未核实到作者公开实现",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.28644"
+        }
+      ],
+      "publication_date": "2026-12-18",
+      "added_date": "2026-12-21",
+      "updated_date": "2026-12-21",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.25603",
+      "canonical_url": "https://arxiv.org/abs/2612.25603",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "model-specializer",
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "first_author": "Chufan Gao",
+      "institution": "Google Research",
+      "institution_source": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "category": "software-engineering",
+      "tags": [
+        "machine-learning-engineering",
+        "fine-tuning",
+        "experiment-design",
+        "evaluation",
+        "multi-agent"
+      ],
+      "summary": "用多代理工作流检查数据切分、指标和基线，再为用户数据选择监督微调或自动提示优化。",
+      "caveat": "主要证据来自模拟用户、自动检查和经校准的模型评分；优化仅单轮，成绩采用失败时保留未适配基线的口径。",
+      "reading_scope": "arXiv v2 作者页、方法与评测流程、13 数据集与五项主任务、审计消融、讨论与官方技术博客",
+      "code_access_status": "作者博客公开；原型的公开实现本轮未核实",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.25603"
+        },
+        {
+          "kind": "blog",
+          "label": "作者技术博客",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+        }
+      ],
+      "publication_date": "2026-12-17",
+      "added_date": "2026-12-21",
+      "updated_date": "2026-12-21",
       "evidence_status": "author-reported"
     }
   ]
