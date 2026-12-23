@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-186-6366f1?style=flat-square" alt="Papers and blogs: 186"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--21-14b8a6?style=flat-square" alt="Updated: 2026-12-21"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-189-6366f1?style=flat-square" alt="Papers and blogs: 189"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--23-14b8a6?style=flat-square" alt="Updated: 2026-12-23"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>51 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>59 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>53 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>60 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-21.md"><b>2026-12-21</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-23.md"><b>2026-12-23</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>NAIST</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28460">&quot;Fix This, Please&quot;: The Price of Delegating Tasks to the GitHub Copilot Cloud Agent</a></b><br><br>追踪 Copilot 云端委派任务的初次请求、开发者修订和合并结果，并分解不同会话的推理开销。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28460">Paper</a><br><a href="https://github.com/risenlab/agentlogs">Artifacts</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Google Research</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25603">Model Specializer: An Agentic System to Democratize LLM Fine-Tuning</a></b><br><br>用多代理工作流检查数据切分、指标和基线，再为用户数据选择监督微调或自动提示优化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25603">Paper</a><br><a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Blog</a></td></tr>
-    <tr><td align="center" valign="middle"><b>University of Georgia</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28644">MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge</a></b><br><br>为代理工具调用建立可更新的安全条件与证据依赖，在执行前复用有效证据并补查缺失信息。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28644">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>InfiX.ai</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37611">DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</a></b><br><br>构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37611">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Zhejiang University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.32257">Runtime Intervention for Reliable Coding Agents</a></b><br><br>在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.32257">Paper</a><br><a href="https://github.com/ZhonghaoJiang/ProcPilot">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>TUHH</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>InfiX.ai</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37611" title="DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?">DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</a></b><br><br>构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37611">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-22</code><br><sub>Zhejiang University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.32257" title="Runtime Intervention for Reliable Coding Agents">Runtime Intervention for Reliable Coding Agents</a></b><br><br>在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.32257">Paper</a><br><a href="https://github.com/ZhonghaoJiang/ProcPilot">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Cambridge</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28759" title="What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a></b><br><br>在相同基座模型和预算上比较优化后的单代理与多代理系统，衡量分工带来的性能和成本变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28759">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>THU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29124" title="SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents">SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents</a></b><br><br>在代理原有的终端搜索结果中加入代码符号索引，让它直接获取完整定义与引用。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29124">Paper</a><br><a href="https://github.com/THU-WingTecher/swelsp">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>NAIST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28460" title="&quot;Fix This, Please&quot;: The Price of Delegating Tasks to the GitHub Copilot Cloud Agent">&quot;Fix This, Please&quot;: The Price of Delegating Tasks to the GitHub Copilot Cloud Agent</a></b><br><br>追踪 Copilot 云端委派任务的初次请求、开发者修订和合并结果，并分解不同会话的推理开销。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28460">Paper</a><br><a href="https://github.com/risenlab/agentlogs">Artifacts</a></td></tr>
@@ -112,6 +114,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>TUHH</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424" title="Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>CMU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29384" title="Self-Induced Livelock in LLM Agent Harnesses">Self-Induced Livelock in LLM Agent Harnesses</a></b><br><br>用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29384">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29253" title="Generative Verification of Evolving Code States for Early Feedback and RL Rewards">Generative Verification of Evolving Code States for Early Feedback and RL Rewards</a></b><br><br>用执行结果与成功修复训练模型，为中间代码生成通过判定、理由及优先排查的行区间。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29253">Paper</a><br><a href="https://github.com/mazihan880/CodeVerifier">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-17</code><br><sub>PKU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.25624" title="Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion">Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</a></b><br><br>让独立代理接手从零生成的仓库，用隐藏维护任务的通过率与成本衡量可维护性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.25624">Paper</a><br><a href="https://github.com/COOLPKU/SpaghettiCodeBench">Code</a></td></tr>

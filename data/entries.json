@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "entries": [
     {
       "id": "reviewbench",
@@ -6996,6 +6996,115 @@
       "publication_date": "2026-12-17",
       "added_date": "2026-12-21",
       "updated_date": "2026-12-21",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.37611",
+      "canonical_url": "https://arxiv.org/abs/2612.37611",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "deepswe-pro",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+      "first_author": "Yuanyi Wang",
+      "institution": "InfiX.ai",
+      "institution_source": "https://arxiv.org/html/2612.37611v1",
+      "category": "coding-agents",
+      "tags": [
+        "coding-agents",
+        "repository-benchmark",
+        "interdependent-requirements",
+        "regression-testing"
+      ],
+      "summary": "构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。",
+      "caveat": "以原创建功能任务为主，难度标注包含主观判断，统一运行框架结果不能单独代表其他框架。",
+      "reading_scope": "arXiv v1 作者页、任务构建与结构标注、隔离运行、主要结果、近失诊断与局限",
+      "code_access_status": "原文所列基准仓库本轮返回 404",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.37611"
+        }
+      ],
+      "publication_date": "2026-12-23",
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.32257",
+      "canonical_url": "https://arxiv.org/abs/2612.32257",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "runtime-intervention-procpilot",
+      "title": "Runtime Intervention for Reliable Coding Agents",
+      "first_author": "Zhonghao Jiang",
+      "institution": "Zhejiang University",
+      "institution_source": "https://arxiv.org/html/2612.32257v1",
+      "category": "coding-agents",
+      "tags": [
+        "runtime-intervention",
+        "trajectory-editing",
+        "workspace-restoration",
+        "software-repair"
+      ],
+      "summary": "在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。",
+      "caveat": "主要验证于 mini-SWE-agent，SWE-bench Pro 抽样百题，部分干预损害原有成功或恢复失败。",
+      "reading_scope": "arXiv v1 作者页、纠偏与状态同步、实验设置、表 II–IV、恢复抽查与作者仓库说明",
+      "code_access_status": "已核实作者公开实现、运行配置及结果文件",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.32257"
+        },
+        {
+          "kind": "code",
+          "label": "作者代码和结果",
+          "url": "https://github.com/ZhonghaoJiang/ProcPilot"
+        }
+      ],
+      "publication_date": "2026-12-22",
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.37424",
+      "canonical_url": "https://arxiv.org/abs/2612.37424",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "id": "digital-nudges-secure-llm-development",
+      "title": "Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding",
+      "first_author": "Nicolás E. Díaz Ferreyra",
+      "institution": "TUHH",
+      "institution_source": "https://arxiv.org/html/2612.37424v1",
+      "category": "software-engineering",
+      "tags": [
+        "secure-coding",
+        "human-factors",
+        "static-analysis",
+        "developer-behavior"
+      ],
+      "summary": "比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。",
+      "caveat": "97 人在短时 Python 任务中使用单一静态扫描器，扫描后修改不能代表真实安全修复。",
+      "reading_scope": "arXiv v1 作者页、两组实验、指标定义、表 1、讨论和有效性威胁，以及作者归档包元数据",
+      "code_access_status": "已核实作者的 Zenodo 复现归档和文件元数据",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.37424"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者复现材料",
+          "url": "https://doi.org/10.5281/zenodo.25454790"
+        }
+      ],
+      "publication_date": "2026-12-23",
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
       "evidence_status": "author-reported"
     }
   ]
