@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-189-6366f1?style=flat-square" alt="Papers and blogs: 189"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--23-14b8a6?style=flat-square" alt="Updated: 2026-12-23"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-192-6366f1?style=flat-square" alt="Papers and blogs: 192"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--24-14b8a6?style=flat-square" alt="Updated: 2026-12-24"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>53 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>60 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>54 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>61 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>46 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>47 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>15 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-23.md"><b>2026-12-23</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-24.md"><b>2026-12-24</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>InfiX.ai</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37611">DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</a></b><br><br>构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37611">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Zhejiang University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.32257">Runtime Intervention for Reliable Coding Agents</a></b><br><br>在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.32257">Paper</a><br><a href="https://github.com/ZhonghaoJiang/ProcPilot">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>TUHH</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Stevens Institute of Technology</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36092">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></b><br><br>分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36092">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>RMC</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>fortiss</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36688">AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</a></b><br><br>以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36688">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>Stevens Institute of Technology</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36092" title="Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></b><br><br>分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36092">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>InfiX.ai</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37611" title="DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?">DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</a></b><br><br>构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37611">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-22</code><br><sub>Zhejiang University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.32257" title="Runtime Intervention for Reliable Coding Agents">Runtime Intervention for Reliable Coding Agents</a></b><br><br>在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.32257">Paper</a><br><a href="https://github.com/ZhonghaoJiang/ProcPilot">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Cambridge</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28759" title="What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a></b><br><br>在相同基座模型和预算上比较优化后的单代理与多代理系统，衡量分工带来的性能和成本变化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28759">Paper</a></td></tr>
@@ -114,6 +115,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>RMC</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207" title="When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>TUHH</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424" title="Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>CMU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29384" title="Self-Induced Livelock in LLM Agent Harnesses">Self-Induced Livelock in LLM Agent Harnesses</a></b><br><br>用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29384">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>Xi’an Jiaotong University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29253" title="Generative Verification of Evolving Code States for Early Feedback and RL Rewards">Generative Verification of Evolving Code States for Early Feedback and RL Rewards</a></b><br><br>用执行结果与成功修复训练模型，为中间代码生成通过判定、理由及优先排查的行区间。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29253">Paper</a><br><a href="https://github.com/mazihan880/CodeVerifier">Code</a></td></tr>
@@ -211,6 +213,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>fortiss</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36688" title="AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents">AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</a></b><br><br>以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36688">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>OpenAI</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/human-oversight-of-ai-research/" title="Staying in the loop: Measuring human oversight of agent-mediated AI research">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></b><br><br>用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。</td><td align="center" valign="middle"><a href="https://openai.com/index/human-oversight-of-ai-research/">Blog</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Georgia</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28644" title="MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge">MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge</a></b><br><br>为代理工具调用建立可更新的安全条件与证据依赖，在执行前复用有效证据并补查缺失信息。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28644">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>Caltech</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.27678" title="Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs">Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs</a></b><br><br>回放脱敏邮件日志并测试授权回执，比较从用户请求独立解析的收件人与工具实际记录的目的地。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.27678">Paper</a><br><a href="https://github.com/jsz-05/agent-recipient-audit">Code</a></td></tr>

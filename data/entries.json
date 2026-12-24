@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "entries": [
     {
       "id": "reviewbench",
@@ -7105,6 +7105,110 @@
       "publication_date": "2026-12-23",
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.36207",
+      "id": "framing-robustness-ai-code-review",
+      "title": "When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers",
+      "first_author": "Karla Gonzalez",
+      "institution": "RMC",
+      "category": "software-engineering",
+      "tags": [
+        "code-review",
+        "review-robustness",
+        "evidence-provenance",
+        "empirical-study"
+      ],
+      "summary": "固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。",
+      "caveat": "作者构造短小补丁并交叉核验，结果随模型变化，不能直接替代生产仓库实测。",
+      "reading_scope": "arXiv v1 作者页、配对条件、图 3 与图 5、对照实验、有效性讨论及 Figshare 归档元数据",
+      "code_access_status": "已核实作者公开的 Figshare 复现归档元数据",
+      "canonical_url": "https://arxiv.org/abs/2612.36207",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.36207v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.36207"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者复现材料",
+          "url": "https://doi.org/10.6084/m9.figshare.35459512"
+        }
+      ],
+      "publication_date": "2026-12-23",
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.36688",
+      "id": "agentguard-authenticated-delegation",
+      "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+      "first_author": "Radouane Bouchekir",
+      "institution": "fortiss",
+      "category": "agent-security",
+      "tags": [
+        "authorization",
+        "delegation",
+        "runtime-policy",
+        "tool-security"
+      ],
+      "summary": "以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。",
+      "caveat": "证据来自模拟基准，受到意图提取、工具覆盖和额外执行成本限制。",
+      "reading_scope": "arXiv v1 作者页、委托与运行时授权架构、威胁边界、表 III 与表 VIII、讨论与结论",
+      "code_access_status": "本轮未核实作者公开实现",
+      "canonical_url": "https://arxiv.org/abs/2612.36688",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.36688v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.36688"
+        }
+      ],
+      "publication_date": "2026-12-23",
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.36092",
+      "id": "supervision-automated-approval",
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "first_author": "Zihan Chen",
+      "institution": "Stevens Institute of Technology",
+      "category": "coding-agents",
+      "tags": [
+        "human-oversight",
+        "permission-prompts",
+        "developer-feedback",
+        "observational-study"
+      ],
+      "summary": "分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。",
+      "caveat": "公开会话为自愿分享，用户自行选择自动审批，切换后反馈变化的部分估计不精确。",
+      "reading_scope": "arXiv v1 作者页、SWE-chat 取样、人工文本编码、表 8、敏感性分析及局限",
+      "code_access_status": "已核实底层 SWE-chat 数据论文，本轮未核实本研究独立实现",
+      "canonical_url": "https://arxiv.org/abs/2612.36092",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.36092v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.36092"
+        }
+      ],
+      "publication_date": "2026-12-23",
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
       "evidence_status": "author-reported"
     }
   ]
