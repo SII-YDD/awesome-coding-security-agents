@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-192-6366f1?style=flat-square" alt="Papers and blogs: 192"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--24-14b8a6?style=flat-square" alt="Updated: 2026-12-24"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-195-6366f1?style=flat-square" alt="Papers and blogs: 195"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--25-14b8a6?style=flat-square" alt="Updated: 2026-12-25"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>54 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>61 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>56 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>62 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-24.md"><b>2026-12-24</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-25.md"><b>2026-12-25</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Stevens Institute of Technology</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36092">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></b><br><br>分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36092">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>RMC</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
-    <tr><td align="center" valign="middle"><b>fortiss</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36688">AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</a></b><br><br>以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36688">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39207">Coding Agents Can Write Code. Can They Delete It?</a></b><br><br>从历史清理提炼可删除目标及证据，测试代理能否清除过时代码并保住公共接口和行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39207">Paper</a><br><a href="https://eyuansu62.github.io/repodiet/">Project</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Huawei Canada</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.38031">Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios</a></b><br><br>为同一可执行任务生成多种需求表述，让教师分配尝试并收集更多可用的编码轨迹。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.38031">Paper</a><br><a href="https://huggingface.co/datasets/PGCodeLLM/statement-portfolios-rebench">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Arcfront</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37838">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></b><br><br>在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37838">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>Huawei Canada</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.38031" title="Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios">Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios</a></b><br><br>为同一可执行任务生成多种需求表述，让教师分配尝试并收集更多可用的编码轨迹。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.38031">Paper</a><br><a href="https://huggingface.co/datasets/PGCodeLLM/statement-portfolios-rebench">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39207" title="Coding Agents Can Write Code. Can They Delete It?">Coding Agents Can Write Code. Can They Delete It?</a></b><br><br>从历史清理提炼可删除目标及证据，测试代理能否清除过时代码并保住公共接口和行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39207">Paper</a><br><a href="https://eyuansu62.github.io/repodiet/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>Stevens Institute of Technology</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36092" title="Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></b><br><br>分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36092">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>InfiX.ai</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37611" title="DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?">DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</a></b><br><br>构建带依赖关系和跨功能约束的仓库级任务，用隐藏功能测试和回归测试衡量代理的完整交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37611">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-22</code><br><sub>Zhejiang University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.32257" title="Runtime Intervention for Reliable Coding Agents">Runtime Intervention for Reliable Coding Agents</a></b><br><br>在代码代理运行中识别偏离任务、冗余探索与缺少验证的行为，纠正行动并同步工作区。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.32257">Paper</a><br><a href="https://github.com/ZhonghaoJiang/ProcPilot">Code</a></td></tr>
@@ -115,6 +117,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>Arcfront</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37838" title="Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></b><br><br>在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37838">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>RMC</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207" title="When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>TUHH</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424" title="Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>CMU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29384" title="Self-Induced Livelock in LLM Agent Harnesses">Self-Induced Livelock in LLM Agent Harnesses</a></b><br><br>用确定性替身与真实模型隔离上下文压缩引发的循环，并按外部进展识别无效重复。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29384">Paper</a></td></tr>

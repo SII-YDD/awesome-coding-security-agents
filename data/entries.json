@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "entries": [
     {
       "id": "reviewbench",
@@ -7209,6 +7209,115 @@
       "publication_date": "2026-12-23",
       "added_date": "2026-12-24",
       "updated_date": "2026-12-24",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.37838",
+      "id": "production-engineering-benchmark",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "first_author": "Shrey Dubey",
+      "institution": "Arcfront",
+      "category": "software-engineering",
+      "tags": [
+        "production-engineering",
+        "evaluation",
+        "release-validation",
+        "replay"
+      ],
+      "summary": "在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。",
+      "caveat": "41 项受控任务，部分加严或保留；成绩依赖模型和运行框架，流量、时间及云成本使用模拟。",
+      "reading_scope": "arXiv v1 作者页、任务与隔离环境、评分器、实验协议、主要结果、加严对照与局限",
+      "code_access_status": "论文称公开了 10 项任务，本轮未核实独立发布入口",
+      "canonical_url": "https://arxiv.org/abs/2612.37838",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.37838v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.37838"
+        }
+      ],
+      "publication_date": "2026-12-24",
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.39207",
+      "id": "repodiet-code-deletion",
+      "title": "Coding Agents Can Write Code. Can They Delete It?",
+      "first_author": "Bowen Qin",
+      "institution": "NUS",
+      "category": "coding-agents",
+      "tags": [
+        "code-deletion",
+        "repository-benchmark",
+        "regression-testing",
+        "maintenance"
+      ],
+      "summary": "从历史清理提炼可删除目标及证据，测试代理能否清除过时代码并保住公共接口和行为。",
+      "caveat": "限存在已知清理机会的 Python 仓库；标签可能漏掉合理清理，安全检查覆盖不了所有下游兼容性。",
+      "reading_scope": "arXiv v1 作者页、样本构造、标签与安全检查、表 2、额外删除审计、局限及作者项目页",
+      "code_access_status": "作者项目页可访问，论文所列代码仓库本轮返回 404",
+      "canonical_url": "https://arxiv.org/abs/2612.39207",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.39207v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.39207"
+        },
+        {
+          "kind": "project",
+          "label": "作者项目与演示",
+          "url": "https://eyuansu62.github.io/repodiet/"
+        }
+      ],
+      "publication_date": "2026-12-24",
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.38031",
+      "id": "statement-portfolios-agent-distillation",
+      "title": "Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios",
+      "first_author": "Youssef Esseddiq Ouatiti",
+      "institution": "Huawei Canada",
+      "category": "coding-agents",
+      "tags": [
+        "distillation",
+        "training-data",
+        "task-specifications",
+        "software-engineering"
+      ],
+      "summary": "为同一可执行任务生成多种需求表述，让教师分配尝试并收集更多可用的编码轨迹。",
+      "caveat": "一个教师和运行框架，等运行次数的开销不同；学生训练语料规模不同，改写也可能增加无依据要求。",
+      "reading_scope": "arXiv v1 作者页、起草和泄漏控制、表 II 和表 V、学生评测、成本、局限和公开数据卡",
+      "code_access_status": "已核实作者公开题面数据；本轮未核实独立完整训练实现",
+      "canonical_url": "https://arxiv.org/abs/2612.38031",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.38031v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.38031"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者需求表述数据",
+          "url": "https://huggingface.co/datasets/PGCodeLLM/statement-portfolios-rebench"
+        }
+      ],
+      "publication_date": "2026-12-24",
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
       "evidence_status": "author-reported"
     }
   ]
