@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-195-6366f1?style=flat-square" alt="Papers and blogs: 195"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--25-14b8a6?style=flat-square" alt="Updated: 2026-12-25"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-198-6366f1?style=flat-square" alt="Papers and blogs: 198"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--26-14b8a6?style=flat-square" alt="Updated: 2026-12-26"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>56 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>62 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>57 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>63 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>47 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>48 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>15 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-25.md"><b>2026-12-25</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-26.md"><b>2026-12-26</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>NUS</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39207">Coding Agents Can Write Code. Can They Delete It?</a></b><br><br>从历史清理提炼可删除目标及证据，测试代理能否清除过时代码并保住公共接口和行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39207">Paper</a><br><a href="https://eyuansu62.github.io/repodiet/">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Huawei Canada</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.38031">Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios</a></b><br><br>为同一可执行任务生成多种需求表述，让教师分配尝试并收集更多可用的编码轨迹。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.38031">Paper</a><br><a href="https://huggingface.co/datasets/PGCodeLLM/statement-portfolios-rebench">Artifacts</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Arcfront</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37838">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></b><br><br>在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37838">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>HUST</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41320">Patch-Conditioned Regression Recovery from Partial Success in Coding Agents</a></b><br><br>从目标已修但引入回归的真实补丁出发，检验代理能否同时保住修复成果和恢复原有行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41320">Paper</a><br><a href="https://huggingface.co/datasets/DataRepo/pcrr-artifact">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>HKUST</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40707">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></b><br><br>复用基准构建技能，将自然语言评测需求转成可执行任务，并独立验证环境与评分逻辑。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40707">Paper</a><br><a href="https://github.com/yixuantt/BenchSage">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Griffith University</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39844">DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses</a></b><br><br>固定底层模型比较编码代理的工具框架，用实际副作用判断执行是否超出任务授权。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39844">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -50,6 +50,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>HUST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41320" title="Patch-Conditioned Regression Recovery from Partial Success in Coding Agents">Patch-Conditioned Regression Recovery from Partial Success in Coding Agents</a></b><br><br>从目标已修但引入回归的真实补丁出发，检验代理能否同时保住修复成果和恢复原有行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41320">Paper</a><br><a href="https://huggingface.co/datasets/DataRepo/pcrr-artifact">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>Huawei Canada</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.38031" title="Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios">Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios</a></b><br><br>为同一可执行任务生成多种需求表述，让教师分配尝试并收集更多可用的编码轨迹。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.38031">Paper</a><br><a href="https://huggingface.co/datasets/PGCodeLLM/statement-portfolios-rebench">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>NUS</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39207" title="Coding Agents Can Write Code. Can They Delete It?">Coding Agents Can Write Code. Can They Delete It?</a></b><br><br>从历史清理提炼可删除目标及证据，测试代理能否清除过时代码并保住公共接口和行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39207">Paper</a><br><a href="https://eyuansu62.github.io/repodiet/">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>Stevens Institute of Technology</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36092" title="Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></b><br><br>分析真实编码会话中的人工审批与模式切换，衡量开发者何时在审批对话中补充新需求。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36092">Paper</a></td></tr>
@@ -117,6 +118,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>HKUST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40707" title="BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></b><br><br>复用基准构建技能，将自然语言评测需求转成可执行任务，并独立验证环境与评分逻辑。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40707">Paper</a><br><a href="https://github.com/yixuantt/BenchSage">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>Arcfront</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37838" title="Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></b><br><br>在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37838">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>RMC</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207" title="When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>TUHH</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37424" title="Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding">Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding</a></b><br><br>比较两种生成代码提交提示，检验明确解释安全风险会怎样影响开发者的扫描与修改行为。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37424">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25454790">Artifacts</a></td></tr>
@@ -216,6 +218,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>Griffith University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39844" title="DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses">DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses</a></b><br><br>固定底层模型比较编码代理的工具框架，用实际副作用判断执行是否超出任务授权。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39844">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>fortiss</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36688" title="AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents">AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</a></b><br><br>以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36688">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>OpenAI</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/human-oversight-of-ai-research/" title="Staying in the loop: Measuring human oversight of agent-mediated AI research">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></b><br><br>用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。</td><td align="center" valign="middle"><a href="https://openai.com/index/human-oversight-of-ai-research/">Blog</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Georgia</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.28644" title="MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge">MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge</a></b><br><br>为代理工具调用建立可更新的安全条件与证据依赖，在执行前复用有效证据并补查缺失信息。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.28644">Paper</a></td></tr>

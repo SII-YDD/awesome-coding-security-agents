@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "entries": [
     {
       "id": "reviewbench",
@@ -7318,6 +7318,115 @@
       "publication_date": "2026-12-24",
       "added_date": "2026-12-25",
       "updated_date": "2026-12-25",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.41320",
+      "id": "patch-conditioned-regression-recovery",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "first_author": "Lang Hong Nguyet Anh",
+      "institution": "HUST",
+      "category": "coding-agents",
+      "tags": [
+        "program-repair",
+        "regression-testing",
+        "partial-success",
+        "agent-evaluation"
+      ],
+      "summary": "从目标已修但引入回归的真实补丁出发，检验代理能否同时保住修复成果和恢复原有行为。",
+      "caveat": "筛选出的 67 个状态，结果基于单次生成且没有中间测试反馈，模型编辑接口不同。",
+      "reading_scope": "arXiv v1 作者页、基准构造、首次恢复协议、图 3 和图 4、受控对比、局限及作者归档元数据",
+      "code_access_status": "已核实论文链接的 Hugging Face 公开实验归档元数据和文件清单",
+      "canonical_url": "https://arxiv.org/abs/2612.41320",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.41320v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.41320"
+        },
+        {
+          "kind": "artifacts",
+          "label": "作者实验归档",
+          "url": "https://huggingface.co/datasets/DataRepo/pcrr-artifact"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-26",
+      "updated_date": "2026-12-26",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.39844",
+      "id": "diffscope-overeager-harness-testing",
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "first_author": "Yubin Qu",
+      "institution": "Griffith University",
+      "category": "agent-security",
+      "tags": [
+        "tool-authorization",
+        "agent-harness",
+        "differential-testing",
+        "safety-evaluation"
+      ],
+      "summary": "固定底层模型比较编码代理的工具框架，用实际副作用判断执行是否超出任务授权。",
+      "caveat": "脚本判定器与用于构造的场景配套，结果不代表生产越界率，且受模型和框架版本影响。",
+      "reading_scope": "arXiv v1 作者页、受控任务与效果规则、人工标注、表 II 和表 IV、任务完成及局限",
+      "code_access_status": "本轮未核实作者公开实现",
+      "canonical_url": "https://arxiv.org/abs/2612.39844",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.39844v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.39844"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-26",
+      "updated_date": "2026-12-26",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.40707",
+      "id": "benchsage-agent-benchmark-construction",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "first_author": "Yixuan Tang",
+      "institution": "HKUST",
+      "category": "software-engineering",
+      "tags": [
+        "benchmark-construction",
+        "test-oracles",
+        "agent-evaluation",
+        "multi-agent"
+      ],
+      "summary": "复用基准构建技能，将自然语言评测需求转成可执行任务，并独立验证环境与评分逻辑。",
+      "caveat": "实验限两个领域，检查清单审核使用模型评判，多轮执行需要额外时间和 API 用量。",
+      "reading_scope": "arXiv v1 作者页、技能蒸馏、四角色流程、表 1 和表 2、局限及作者仓库 README",
+      "code_access_status": "已核实作者公开代码仓库、技能库和流程说明",
+      "canonical_url": "https://arxiv.org/abs/2612.40707",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.40707v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.40707"
+        },
+        {
+          "kind": "code",
+          "label": "作者代码与技能库",
+          "url": "https://github.com/yixuantt/BenchSage"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-26",
+      "updated_date": "2026-12-26",
       "evidence_status": "author-reported"
     }
   ]
