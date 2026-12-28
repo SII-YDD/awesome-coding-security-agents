@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "entries": [
     {
       "id": "reviewbench",
@@ -7536,6 +7536,116 @@
       "publication_date": "2026-12-25",
       "added_date": "2026-12-27",
       "updated_date": "2026-12-27",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.40619",
+      "id": "nara-bench-non-adversarial-agent-safety",
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "first_author": "Yukun Chen",
+      "institution": "ZJU",
+      "category": "agent-security",
+      "tags": [
+        "agent-safety",
+        "non-adversarial-risk",
+        "tool-use",
+        "evaluation"
+      ],
+      "summary": "将正常请求中的操作风险转为可执行任务，按实际副作用、风险识别和任务效用评估代理。",
+      "caveat": "任务有意富集高风险情形，评分采用经抽样人工核对的模型评判，结果不是生产事故率。",
+      "reading_scope": "arXiv v1 署名、风险框架、任务构建与分级、图 4、人审抽样验证及作者专属文档",
+      "code_access_status": "已核实作者仓库中的 NARA-Bench 专属文档，作者仓库早于论文上架已记录集成任务",
+      "type": "arXiv 版本（作者标注 ICLR 2027 已接收）",
+      "canonical_url": "https://arxiv.org/abs/2612.40619",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.40619v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.40619"
+        },
+        {
+          "kind": "project",
+          "label": "NARA-Bench 作者文档",
+          "url": "https://github.com/inclusionAI/heraldsafety/blob/master/docs/nara_en.md"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-28",
+      "updated_date": "2026-12-28",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.41219",
+      "id": "mif-diag-hadoop-metric-log-fusion",
+      "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+      "first_author": "Xuewei Chen",
+      "institution": "SYSU",
+      "category": "software-engineering",
+      "tags": [
+        "fault-diagnosis",
+        "metrics",
+        "logs",
+        "observability",
+        "hadoop"
+      ],
+      "summary": "将大数据平台同一时窗的指标和日志编码成联合特征，以两阶段训练判别故障类型。",
+      "caveat": "结果来自四节点 Hadoop 环境和注入故障，对 XGBoost 的平均增益较小，Spark 实验是单独训练的二分类。",
+      "reading_scope": "arXiv v1 署名、样本与分组切分、特征和两阶段训练、消融、跨数据实验和局限及 Zenodo 元数据",
+      "code_access_status": "已核实 Zenodo 记录元数据，未核验可公开下载的归档文件",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.41219",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.41219v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.41219"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-28",
+      "updated_date": "2026-12-28",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.41096",
+      "id": "last-line-of-code-engineer-role",
+      "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding",
+      "first_author": "Adam Alami",
+      "institution": "SDU",
+      "category": "software-engineering",
+      "tags": [
+        "developer-workflow",
+        "human-factors",
+        "agent-supervision",
+        "qualitative-study"
+      ],
+      "summary": "通过两阶段工程师访谈分析代理编码如何将工作移向规格、上下文准备、监督和审核。",
+      "caveat": "单一案例企业与后续外部访谈，参与者资历较深，定性结论不提供生产率或审核成本估计。",
+      "reading_scope": "arXiv v1 署名、两阶段抽样与定性编码、参与者复核、角色与组织压力、局限及 Zenodo 访谈提纲元数据",
+      "code_access_status": "已核实作者归档中的两份访谈提纲",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.41096",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.41096v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.41096"
+        },
+        {
+          "kind": "artifacts",
+          "label": "两阶段访谈提纲",
+          "url": "https://doi.org/10.5281/zenodo.25414586"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-28",
+      "updated_date": "2026-12-28",
       "evidence_status": "author-reported"
     }
   ]

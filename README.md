@@ -7,18 +7,18 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-201-6366f1?style=flat-square" alt="Papers and blogs: 201"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--27-14b8a6?style=flat-square" alt="Updated: 2026-12-27"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-204-6366f1?style=flat-square" alt="Papers and blogs: 204"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--28-14b8a6?style=flat-square" alt="Updated: 2026-12-28"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>59 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>63 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>65 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>49 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>50 entries</sub></td>
   </tr>
   <tr>
     <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>15 entries</sub></td>
@@ -30,15 +30,15 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-27.md"><b>2026-12-27</b></a> &nbsp;·&nbsp; 3 新增
+  <a href="updates/2026-12-28.md"><b>2026-12-28</b></a> &nbsp;·&nbsp; 3 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>CUHK</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a></b><br><br>随多轮需求更新调整测试期望，并回放历史构建以检查旧功能保留、规则变更及回归。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41291">Paper</a><br><a href="https://github.com/suyoumo/3DGameAgentBench">Code</a><br><a href="https://3dgameagentbench.github.io/">Project</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Huawei Canada</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40020">MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory</a></b><br><br>记录代理提示每次修改的理由与验证结果，沿候选版本的演化路径检索经验以指导下一轮优化。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40020">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>MAIVER</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40629">Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</a></b><br><br>为长期记忆关联可核验的参数级授权记录，并在记忆派生和工具执行时检查权限范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40629">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>SYSU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41219">MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms</a></b><br><br>将大数据平台同一时窗的指标和日志编码成联合特征，以两阶段训练判别故障类型。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41219">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><b>SDU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41096">The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding</a></b><br><br>通过两阶段工程师访谈分析代理编码如何将工作移向规格、上下文准备、监督和审核。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41096">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25414586">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>ZJU</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40619">From Security to Safety: Towards Non-Adversarial Risks of AI Agents</a></b><br><br>将正常请求中的操作风险转为可执行任务，按实际副作用、风险识别和任务效用评估代理。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40619">Paper</a><br><a href="https://github.com/inclusionAI/heraldsafety/blob/master/docs/nara_en.md">Project</a></td></tr>
   </tbody>
 </table>
 
@@ -120,6 +120,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>SDU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41096" title="The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding">The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding</a></b><br><br>通过两阶段工程师访谈分析代理编码如何将工作移向规格、上下文准备、监督和审核。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41096">Paper</a><br><a href="https://doi.org/10.5281/zenodo.25414586">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>SYSU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.41219" title="MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms">MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms</a></b><br><br>将大数据平台同一时窗的指标和日志编码成联合特征，以两阶段训练判别故障类型。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.41219">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>HKUST</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40707" title="BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></b><br><br>复用基准构建技能，将自然语言评测需求转成可执行任务，并独立验证环境与评分逻辑。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40707">Paper</a><br><a href="https://github.com/yixuantt/BenchSage">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-24</code><br><sub>Arcfront</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.37838" title="Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></b><br><br>在运行中的隔离服务里复现工单与发布流程，回放后续事件来验收代理的变更。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.37838">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>RMC</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36207" title="When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers">When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers</a></b><br><br>固定任务和代码差异，用配对的正确及错误补丁衡量拉取请求描述对模型审查决策的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36207">Paper</a><br><a href="https://doi.org/10.6084/m9.figshare.35459512">Artifacts</a></td></tr>
@@ -221,6 +223,7 @@
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
     <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>MAIVER</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40629" title="Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory">Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</a></b><br><br>为长期记忆关联可核验的参数级授权记录，并在记忆派生和工具执行时检查权限范围。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40629">Paper</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>ZJU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.40619" title="From Security to Safety: Towards Non-Adversarial Risks of AI Agents">From Security to Safety: Towards Non-Adversarial Risks of AI Agents</a></b><br><br>将正常请求中的操作风险转为可执行任务，按实际副作用、风险识别和任务效用评估代理。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.40619">Paper</a><br><a href="https://github.com/inclusionAI/heraldsafety/blob/master/docs/nara_en.md">Project</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-25</code><br><sub>Griffith University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.39844" title="DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses">DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses</a></b><br><br>固定底层模型比较编码代理的工具框架，用实际副作用判断执行是否超出任务授权。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.39844">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-23</code><br><sub>fortiss</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.36688" title="AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents">AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</a></b><br><br>以签名委托链和按任务生成的授权策略约束代理工具调用，由模型外的执行层核验。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.36688">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>OpenAI</sub></td><td align="center" valign="middle"><b><a href="https://openai.com/index/human-oversight-of-ai-research/" title="Staying in the loop: Measuring human oversight of agent-mediated AI research">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></b><br><br>用内部日志和理解测验衡量代理作出的研究设计决策，以及研究者对这些决策的掌握情况。</td><td align="center" valign="middle"><a href="https://openai.com/index/human-oversight-of-ai-research/">Blog</a></td></tr>
