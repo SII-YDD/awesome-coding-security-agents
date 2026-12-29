@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "entries": [
     {
       "id": "reviewbench",
@@ -7646,6 +7646,107 @@
       "publication_date": "2026-12-25",
       "added_date": "2026-12-28",
       "updated_date": "2026-12-28",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.40453",
+      "id": "titrate-agent-evaluation-budget",
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "first_author": "Junda He",
+      "institution": "SMU",
+      "category": "software-engineering",
+      "tags": [
+        "agent-benchmarks",
+        "adaptive-evaluation",
+        "evaluation-cost"
+      ],
+      "summary": "用历史评测记录估算整套基准的得分，自适应选择新代理需要执行与复跑的任务。",
+      "caveat": "随机划分的覆盖率受历史记录代表性影响；按时间留出的 SWE-bench Verified 上，默认方案覆盖率降低，恢复覆盖需要增加执行量。",
+      "reading_scope": "核对 arXiv v1 署名、题目选择与停止机制、复跑效用、六套基准、时间留出、成本分析及官方复现仓库文件结构。",
+      "code_access_status": "已核实作者公开复现包，包含代码、评测数据与结果目录",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.40453",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.40453v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.40453"
+        },
+        {
+          "kind": "code",
+          "label": "作者复现包",
+          "url": "https://github.com/JundaHe/titrate-replication"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.40097",
+      "id": "state-in-plain-words-agent-handoffs",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "first_author": "Yiheng Sun",
+      "institution": "Shenzhen University",
+      "category": "coding-agents",
+      "tags": [
+        "agent-handoffs",
+        "state-representation",
+        "agent-reliability"
+      ],
+      "summary": "比较完整记录与交接摘要下的决策，衡量主题事实、结论状态和更新条件的保留。",
+      "caveat": "预定义决策选项与模型评审限制向生产环境的外推；充分找回已探查主题也可能遗漏其他约束。",
+      "reading_scope": "核对 arXiv v1 署名、六个语料与任务抽样、交接和读者探针、决策配对结果、状态漂移、人机审阅变体及局限。",
+      "code_access_status": "本轮未核实作者公开实现",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.40097",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.40097v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.40097"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.40172",
+      "id": "arcport-safety-monitor-transfer",
+      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+      "first_author": "Woo Seob Sim",
+      "institution": "Yonsei University College of Medicine",
+      "category": "agent-security",
+      "tags": [
+        "model-update",
+        "safety-monitoring",
+        "activation-based-monitoring"
+      ],
+      "summary": "保留旧监控分数，用它在更新后的模型上重新选择读取层、拟合安全监控器并校准告警。",
+      "caveat": "迁移依赖可重放提示和新版内部激活，旧监控偏差可能传递，固定误报率处的召回可能低于升级前。",
+      "reading_scope": "核对 arXiv v1 署名、归档分数和层选择、六套留出基准、八个模型的 39 次更新、固定误报率结果及局限。",
+      "code_access_status": "本轮未核实作者公开实现",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.40172",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.40172v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.40172"
+        }
+      ],
+      "publication_date": "2026-12-25",
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "evidence_status": "author-reported"
     }
   ]
