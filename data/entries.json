@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "entries": [
     {
       "id": "reviewbench",
@@ -7747,6 +7747,134 @@
       "publication_date": "2026-12-25",
       "added_date": "2026-12-29",
       "updated_date": "2026-12-29",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.46686",
+      "id": "tell-only-what-you-know-interrupted-tool-calls",
+      "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+      "first_author": "Shuyang Xie",
+      "institution": "HIT",
+      "category": "agent-security",
+      "tags": [
+        "tool-recovery",
+        "idempotency",
+        "execution-harness"
+      ],
+      "summary": "比较编码代理在工具调用中断后的状态报告，测试可信恢复信息对重复执行的影响。",
+      "caveat": "受控任务与所选 CLI 版本限定外推范围；部分干预同时修改结果文案与恢复逻辑。",
+      "reading_scope": "核对 arXiv v1 的署名、故障切点、HarnessCheck 标注方案、真实模型重复执行对照、远程任务状态接口与局限。",
+      "code_access_status": "论文称发布 HarnessCheck 与记录，未核实可公开下载的作者仓库",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.46686",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.46686v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.46686"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.45715",
+      "id": "agenticops-independent-acceptance",
+      "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+      "first_author": "Yongyao Duan",
+      "institution": "OpenCSG",
+      "category": "software-engineering",
+      "tags": [
+        "independent-verification",
+        "merge-gates",
+        "agent-workflows"
+      ],
+      "summary": "把编码代理的合并许可绑定到具体提交与独立验收证据，并比较自身、同伴和隐藏测试的判断。",
+      "caveat": "对照使用单一模型和少量公开 Python 项目，组织日志来自工具开发方，无法隔离审批的因果效果。",
+      "reading_scope": "核对 arXiv v1 的署名、合并与任务归属机制、72 仓库可见范围的组织快照、整项目复建对照、同预算比较和局限。",
+      "code_access_status": "论文描述了 Scion 与 CSGClaw，未核实整套实验的公开实现或复现包",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.45715",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.45715v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.45715"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.46964",
+      "id": "realcodebench-scope-aware-coding-evaluation",
+      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "first_author": "Mengjie Ren",
+      "institution": "Dots Studio",
+      "category": "coding-agents",
+      "tags": [
+        "coding-agent-benchmarks",
+        "multi-turn",
+        "requirement-retention"
+      ],
+      "summary": "用从开发会话重建的多轮任务，逐轮检验仍有效的需求并统计中途失败及最终交付。",
+      "caveat": "采用模拟用户与验证模型，局限于单次会话和单个开发者，生命周期分用中途失败近似监督与返工。",
+      "reading_scope": "核对 arXiv v1 的署名、场景重建、分轮需求范围、生命周期评分、九模型实验、验证者一致性和项目链接状态。",
+      "code_access_status": "论文所列 GitHub 仓库已核实为空，项目页返回 HTTP 404",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.46964",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.46964v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.46964"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.46079",
+      "id": "dclar-bench-coding-agent-clarification",
+      "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
+      "first_author": "Kunyi Li",
+      "institution": "ZJU",
+      "category": "coding-agents",
+      "tags": [
+        "requirements",
+        "clarification",
+        "coding-agent-benchmarks"
+      ],
+      "summary": "用成对需求检验编码代理能否澄清未决行为，并追踪未询问时补丁如何落实这些选择。",
+      "caveat": "仅三个模型、一个运行框架和单轮澄清协议，行为后果的分层样本较少，提问与实现结果关系是观察性的。",
+      "reading_scope": "核对 arXiv v1 的署名、DClar-Bench 构造与抽样人工复核、决策可见性、语义匹配、实现结果与局限。",
+      "code_access_status": "本轮未核实作者公开数据集或实现",
+      "type": "arXiv 预印本",
+      "canonical_url": "https://arxiv.org/abs/2612.46079",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.46079v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.46079"
+        }
+      ],
+      "publication_date": "2026-12-30",
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30",
       "evidence_status": "author-reported"
     }
   ]
