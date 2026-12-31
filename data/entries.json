@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "entries": [
     {
       "id": "reviewbench",
@@ -7875,6 +7875,143 @@
       "publication_date": "2026-12-30",
       "added_date": "2026-12-30",
       "updated_date": "2026-12-30",
+      "evidence_status": "author-reported"
+    },
+    {
+      "id": "microsoft-when-coding-agents-agree",
+      "title": "When coding agents agree",
+      "first_author": "Aadharsh Kannan",
+      "institution": "Microsoft",
+      "publication_date": "2026-12-28",
+      "publication_kind": "blog",
+      "canonical_url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+      "institution_source": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+      "type": "一手技术博客",
+      "category": "coding-agents",
+      "tags": [
+        "code-review",
+        "feedback-loops",
+        "review-evaluation"
+      ],
+      "summary": "用对照评论测量编码代理的采纳偏差，再用同版本评审比较审查说明的持续改进。",
+      "caveat": "内部样本与模型评审限制外推；答复中承诺修改属于采纳口径，未直接衡量实际修复和缺陷率。",
+      "reading_scope": "通读 Microsoft Command Line 原文，核对评论对照、答复口径、评审评分表、影子版本与相同提交分析。",
+      "code_access_status": "原文未提供可核验的实验数据或代码链接",
+      "links": [
+        {
+          "kind": "blog",
+          "label": "Microsoft 技术原文",
+          "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
+        }
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.45996",
+      "id": "benchaudit-app-generation-measurement",
+      "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+      "first_author": "Xikai Yan",
+      "institution": "AMAP",
+      "publication_date": "2026-12-30",
+      "type": "arXiv 预印本",
+      "category": "software-engineering",
+      "tags": [
+        "benchmark-audit",
+        "judge-reliability",
+        "app-generation"
+      ],
+      "summary": "从评分源码和归档记录重算应用生成榜单，核查成功率含义、评审一致性与排名敏感性。",
+      "caveat": "来自单一平台且样本类别不均；视觉评审的提示与模型快照未能完全分离，匿名包不含原始截图。",
+      "reading_scope": "核对 arXiv v1 PDF 署名、HTML 的样本与分母、重评分设计、十种聚合规则、敏感性分析、局限与数据声明；arXiv 元数据的一作拼法为 Xikai Yang。",
+      "code_access_status": "数据声明描述匿名包和离线脚本，本轮未核实公开下载地址",
+      "canonical_url": "https://arxiv.org/abs/2612.45996",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/pdf/2612.45996",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.45996"
+        }
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.45894",
+      "id": "carrybench-maintaining-agent-generated-code",
+      "title": "Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework",
+      "first_author": "Mo Chi",
+      "institution": "HKUST(GZ)",
+      "publication_date": "2026-12-30",
+      "type": "arXiv 预印本",
+      "category": "software-engineering",
+      "tags": [
+        "maintainability",
+        "code-reuse",
+        "coding-agent-evaluation"
+      ],
+      "summary": "冻结生成代码，让固定的维护者预测行为、构建复用程序与编写测试，衡量后续工作难度。",
+      "caveat": "任务协议采用三种固定模型维护者和 13 个项目；token 用量不是人类耗时，静态特征分析只给出关联。",
+      "reading_scope": "核对 arXiv v1 PDF 一作单位、两阶段协议、三类维护任务及控制、Kendall 排名相关、局限、附录开销和作者仓库 README。",
+      "code_access_status": "已核实作者公开实现、任务资产、配置及运行说明",
+      "canonical_url": "https://arxiv.org/abs/2612.45894",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/pdf/2612.45894",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.45894"
+        },
+        {
+          "kind": "code",
+          "label": "CarryBench 作者实现",
+          "url": "https://github.com/IcohM/CarryBench"
+        }
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.45840",
+      "id": "claim-vs-state-receipt-conditioned-recovery",
+      "title": "Claim vs. State: Evidence-Conditioned Recovery and Shared-Error Consensus in Multi-Agent Systems under Partial Observation",
+      "first_author": "Zhiheng Zhang",
+      "institution": "Independent Researcher",
+      "publication_date": "2026-12-30",
+      "type": "arXiv 预印本",
+      "category": "agent-security",
+      "tags": [
+        "recovery",
+        "operation-receipts",
+        "agent-reliability"
+      ],
+      "summary": "在合成工作流注入状态故障，比较直接回执、重试和同观测评审对完成声明与重复操作的影响。",
+      "caveat": "回执策略直接使用与评分相同的全量状态，零误报来自实验设计，不能推导现实服务的可靠性。",
+      "reading_scope": "核对 arXiv v1 的代理状态模型与回执、200 个合成任务、五个策略、陈旧观察与重复操作对照、局限和作者公开工件目录。",
+      "code_access_status": "已核实作者公开任务、实现、结果和复现脚本",
+      "canonical_url": "https://arxiv.org/abs/2612.45840",
+      "publication_kind": "paper",
+      "institution_source": "https://arxiv.org/html/2612.45840v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.45840"
+        },
+        {
+          "kind": "code",
+          "label": "故障注入基准与复现脚本",
+          "url": "https://github.com/zhiheng-zhang-Mera/CRI-arxiv-pub"
+        }
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
       "evidence_status": "author-reported"
     }
   ]
