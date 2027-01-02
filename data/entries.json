@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "entries": [
     {
       "id": "reviewbench",
@@ -8012,6 +8012,149 @@
       ],
       "added_date": "2026-12-31",
       "updated_date": "2026-12-31",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.50907",
+      "id": "swe-steer-error-state-correction",
+      "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+      "first_author": "Fang Niu",
+      "institution": "Tsinghua University",
+      "category": "coding-agents",
+      "tags": [
+        "error-recovery",
+        "coding-agent-benchmarks",
+        "behavioral-feedback"
+      ],
+      "summary": "保留编码代理失败后的工作区与会话记录，从相同状态对比有无行为反馈时的修复效果。",
+      "caveat": "失败状态均由同一模型生成；快照不保留进程内存，部分任务的最终验收依赖原基准的模型辅助评审。",
+      "reading_scope": "核对 arXiv v1 的署名、82 个失败状态的筛选与成对设置、隔离评测、13 模型表现、token 统计、快照局限和 ModelScope 文件索引。",
+      "code_access_status": "已核实 ModelScope 公开数据集、任务、环境和工具目录；未运行环境或复现模型评测",
+      "canonical_url": "https://arxiv.org/abs/2612.50907",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.50907v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.50907"
+        },
+        {
+          "kind": "artifacts",
+          "label": "SWE-Steer 公开数据集",
+          "url": "https://modelscope.cn/datasets/nf2026/SteerBench"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "added_date": "2027-01-02",
+      "updated_date": "2027-01-02",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.50184",
+      "id": "webdevhorizon-complete-feature-delivery",
+      "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+      "first_author": "Lishui Fan",
+      "institution": "ZJU",
+      "category": "software-engineering",
+      "tags": [
+        "full-stack",
+        "feature-delivery",
+        "execution-based-evaluation"
+      ],
+      "summary": "从已发布的 Web 功能重建开发任务，用界面、接口和持久化检查衡量端到端交付。",
+      "caveat": "主实验共享同一运行框架，选取公开 Web 项目和历史功能，不能排除训练接触；本地测试通过率与最终验收指标不同。",
+      "reading_scope": "核对 arXiv v1 一作的首个单位、任务抽取、目标及回归检查、共享运行框架、成本表、最后一次本地测试分析、附录局限与公开仓库目录。",
+      "code_access_status": "已核实作者公开提供评测脚本、任务包与结果目录；部分材料按许可给出重建说明",
+      "canonical_url": "https://arxiv.org/abs/2612.50184",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.50184v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.50184"
+        },
+        {
+          "kind": "code",
+          "label": "WebDevHorizon 作者仓库",
+          "url": "https://github.com/ZJUFLS/WebDevHorizon"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "added_date": "2027-01-02",
+      "updated_date": "2027-01-02",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.49650",
+      "id": "spire-agentic-rust-verification",
+      "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+      "first_author": "Ruize Tang",
+      "institution": "Microsoft Research",
+      "category": "formal-verification",
+      "tags": [
+        "rust",
+        "verus",
+        "specification-strength"
+      ],
+      "summary": "用独立审查与机械检查增强 Rust 正确性规格，验证外部假设和证明在不同求解条件下的稳定性。",
+      "caveat": "七个项目的初始高层目标由作者拟定，覆盖率针对入口可达的可执行代码；大型系统成本及验证范围依模型而异。",
+      "reading_scope": "核对 arXiv v1 PDF 署名、准备到终审流程、外部契约准确性测试、表 2 和 7.1–7.2 节的覆盖率、重验证、耗时及人工限制。",
+      "code_access_status": "未核实 Spire 框架本身的公开复现仓库，论文引用的系统仓库不是 Spire 实现",
+      "canonical_url": "https://arxiv.org/abs/2612.49650",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/pdf/2612.49650",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.49650"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "added_date": "2027-01-02",
+      "updated_date": "2027-01-02",
+      "evidence_status": "author-reported"
+    },
+    {
+      "paper_id": "2612.50659",
+      "id": "rlreviewer-structured-review-comments",
+      "title": "RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning",
+      "first_author": "Junji Yu",
+      "institution": "TJU",
+      "category": "software-engineering",
+      "tags": [
+        "code-review",
+        "reinforcement-learning",
+        "issue-localization"
+      ],
+      "summary": "将代码审查训练拆为定位行、判断规则与撰写意见，并用分项奖励优化结构化输出。",
+      "caveat": "主要评测与既有审查标注的匹配，未在生产审查流程直接验证实际修复收益，公开仓库预训练接触仍可能存在。",
+      "reading_scope": "核对 arXiv v1 署名、CodeReviewer 划分、行和规则奖励、评论相似度、训练对照、外部效度及作者仓库目录。",
+      "code_access_status": "已核实作者公开复现仓库包含代码和补充材料目录",
+      "canonical_url": "https://arxiv.org/abs/2612.50659",
+      "publication_kind": "paper",
+      "type": "arXiv 预印本",
+      "institution_source": "https://arxiv.org/html/2612.50659v1",
+      "links": [
+        {
+          "kind": "paper",
+          "label": "arXiv 论文",
+          "url": "https://arxiv.org/abs/2612.50659"
+        },
+        {
+          "kind": "code",
+          "label": "RLReviewer 复现包",
+          "url": "https://github.com/salted-yu/RLReviewer"
+        }
+      ],
+      "publication_date": "2027-01-01",
+      "added_date": "2027-01-02",
+      "updated_date": "2027-01-02",
       "evidence_status": "author-reported"
     }
   ]

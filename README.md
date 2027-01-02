@@ -7,21 +7,21 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-215-6366f1?style=flat-square" alt="Papers and blogs: 215"></a>
-  <a href="updates/"><img src="https://img.shields.io/badge/updated-2026--12--31-14b8a6?style=flat-square" alt="Updated: 2026-12-31"></a>
+  <a href="data/entries.json"><img src="https://img.shields.io/badge/papers_%26_blogs-219-6366f1?style=flat-square" alt="Papers and blogs: 219"></a>
+  <a href="updates/"><img src="https://img.shields.io/badge/updated-2027--01--02-14b8a6?style=flat-square" alt="Updated: 2027-01-02"></a>
 </p>
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>63 entries</sub></td>
-    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>69 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#coding-agents"><b>01 · Coding Agents</b></a><br><sub>64 entries</sub></td>
+    <td width="50%" align="center" valign="middle"><a href="#software-engineering"><b>02 · AI Software Engineering</b></a><br><sub>71 entries</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle"><a href="#vulnerability-discovery"><b>03 · Vulnerability Discovery</b></a><br><sub>15 entries</sub></td>
     <td width="50%" align="center" valign="middle"><a href="#agent-security"><b>04 · Agent Security</b></a><br><sub>53 entries</sub></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>15 entries</sub></td>
+    <td colspan="2" width="100%" align="center" valign="middle"><a href="#formal-verification"><b>05 · Formal Verification</b></a><br><sub>16 entries</sub></td>
   </tr>
 </table>
 
@@ -30,16 +30,16 @@
 <h2 align="center">每日新增 · Daily Updates</h2>
 
 <p align="center">
-  <a href="updates/2026-12-31.md"><b>2026-12-31</b></a> &nbsp;·&nbsp; 4 新增
+  <a href="updates/2027-01-02.md"><b>2027-01-02</b></a> &nbsp;·&nbsp; 4 新增
 </p>
 
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Org · Topic</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
-    <tr><td align="center" valign="middle"><b>Microsoft</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/">When coding agents agree</a></b><br><br>用对照评论测量编码代理的采纳偏差，再用同版本评审比较审查说明的持续改进。</td><td align="center" valign="middle"><a href="https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/">Blog</a></td></tr>
-    <tr><td align="center" valign="middle"><b>AMAP</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45996">BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks</a></b><br><br>从评分源码和归档记录重算应用生成榜单，核查成功率含义、评审一致性与排名敏感性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45996">Paper</a></td></tr>
-    <tr><td align="center" valign="middle"><b>HKUST(GZ)</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45894">Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework</a></b><br><br>冻结生成代码，让固定的维护者预测行为、构建复用程序与编写测试，衡量后续工作难度。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45894">Paper</a><br><a href="https://github.com/IcohM/CarryBench">Code</a></td></tr>
-    <tr><td align="center" valign="middle"><b>Independent Researcher</b><br><br><sub>Agent Security</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45840">Claim vs. State: Evidence-Conditioned Recovery and Shared-Error Consensus in Multi-Agent Systems under Partial Observation</a></b><br><br>在合成工作流注入状态故障，比较直接回执、重试和同观测评审对完成声明与重复操作的影响。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45840">Paper</a><br><a href="https://github.com/zhiheng-zhang-Mera/CRI-arxiv-pub">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Tsinghua University</b><br><br><sub>Coding Agents</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50907">SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions</a></b><br><br>保留编码代理失败后的工作区与会话记录，从相同状态对比有无行为反馈时的修复效果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50907">Paper</a><br><a href="https://modelscope.cn/datasets/nf2026/SteerBench">Artifacts</a></td></tr>
+    <tr><td align="center" valign="middle"><b>TJU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50659">RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning</a></b><br><br>将代码审查训练拆为定位行、判断规则与撰写意见，并用分项奖励优化结构化输出。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50659">Paper</a><br><a href="https://github.com/salted-yu/RLReviewer">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>ZJU</b><br><br><sub>AI Software Engineering</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50184">WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery</a></b><br><br>从已发布的 Web 功能重建开发任务，用界面、接口和持久化检查衡量端到端交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50184">Paper</a><br><a href="https://github.com/ZJUFLS/WebDevHorizon">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><b>Microsoft Research</b><br><br><sub>Formal Verification</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.49650">Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems</a></b><br><br>用独立审查与机械检查增强 Rust 正确性规格，验证外部假设和证明在不同求解条件下的稳定性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.49650">Paper</a></td></tr>
   </tbody>
 </table>
 
@@ -51,6 +51,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2027-01-01</code><br><sub>Tsinghua University</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50907" title="SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions">SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions</a></b><br><br>保留编码代理失败后的工作区与会话记录，从相同状态对比有无行为反馈时的修复效果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50907">Paper</a><br><a href="https://modelscope.cn/datasets/nf2026/SteerBench">Artifacts</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-30</code><br><sub>ZJU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.46079" title="When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement">When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement</a></b><br><br>用成对需求检验编码代理能否澄清未决行为，并追踪未询问时补丁如何落实这些选择。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.46079">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-30</code><br><sub>Dots Studio</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.46964" title="RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience">RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience</a></b><br><br>用从开发会话重建的多轮任务，逐轮检验仍有效的需求并统计中途失败及最终交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.46964">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-28</code><br><sub>Microsoft</sub></td><td align="center" valign="middle"><b><a href="https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/" title="When coding agents agree">When coding agents agree</a></b><br><br>用对照评论测量编码代理的采纳偏差，再用同版本评审比较审查说明的持续改进。</td><td align="center" valign="middle"><a href="https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/">Blog</a></td></tr>
@@ -125,6 +126,8 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2027-01-01</code><br><sub>ZJU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50184" title="WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery">WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery</a></b><br><br>从已发布的 Web 功能重建开发任务，用界面、接口和持久化检查衡量端到端交付。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50184">Paper</a><br><a href="https://github.com/ZJUFLS/WebDevHorizon">Code</a></td></tr>
+    <tr><td align="center" valign="middle"><code>2027-01-01</code><br><sub>TJU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.50659" title="RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning">RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning</a></b><br><br>将代码审查训练拆为定位行、判断规则与撰写意见，并用分项奖励优化结构化输出。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.50659">Paper</a><br><a href="https://github.com/salted-yu/RLReviewer">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-30</code><br><sub>HKUST(GZ)</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45894" title="Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework">Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework</a></b><br><br>冻结生成代码，让固定的维护者预测行为、构建复用程序与编写测试，衡量后续工作难度。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45894">Paper</a><br><a href="https://github.com/IcohM/CarryBench">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-30</code><br><sub>AMAP</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45996" title="BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks">BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks</a></b><br><br>从评分源码和归档记录重算应用生成榜单，核查成功率含义、评审一致性与排名敏感性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45996">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-30</code><br><sub>OpenCSG</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.45715" title="AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement">AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement</a></b><br><br>把编码代理的合并许可绑定到具体提交与独立验收证据，并比较自身、同伴和隐藏测试的判断。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.45715">Paper</a></td></tr>
@@ -295,6 +298,7 @@
 <table align="center" width="100%">
   <thead><tr><th width="17%" align="center" valign="middle">Date · Org</th><th width="68%" align="center" valign="middle">Research</th><th width="15%" align="center" valign="middle">Resources</th></tr></thead>
   <tbody>
+    <tr><td align="center" valign="middle"><code>2027-01-01</code><br><sub>Microsoft Research</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.49650" title="Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems">Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems</a></b><br><br>用独立审查与机械检查增强 Rust 正确性规格，验证外部假设和证明在不同求解条件下的稳定性。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.49650">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-18</code><br><sub>University of Dhaka</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.29125" title="CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels">CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</a></b><br><br>让代理为 Rust CUDA 内核同时生成代码与形式证明，并用编译产物扫描和 GPU 差分测试核对结果。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.29125">Paper</a><br><a href="https://github.com/meunaught/CuVerFlo">Code</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-15</code><br><sub>SJTU</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.20556" title="vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture">vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</a></b><br><br>把工具调用、取消与插件状态收归小型会话内核，并验证异步中断下的状态与权限约束。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.20556">Paper</a></td></tr>
     <tr><td align="center" valign="middle"><code>2026-12-10</code><br><sub>UC Berkeley</sub></td><td align="center" valign="middle"><b><a href="https://arxiv.org/abs/2612.14408" title="Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild">Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</a></b><br><br>让代理在两种证明系统中执行对应反例，检查和修正仓库级形式化翻译的语义偏差。</td><td align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14408">Paper</a></td></tr>
